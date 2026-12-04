@@ -15,7 +15,7 @@ Winner of the voice and video agents track at Build Circuit 2026, London.
 
 ## Try it offline
 
-No accounts or keys needed. You need Node.js 22 or newer.
+No accounts or keys needed. You need Node.js 22.18 or newer.
 
 ```bash
 npm install
