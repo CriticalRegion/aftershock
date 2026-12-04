@@ -1,0 +1,4255 @@
+[
+  {
+    "t": 0.1,
+    "status": {
+      "residentId": "r227",
+      "state": "safe",
+      "withPeople": [
+        "r225",
+        "r226"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 1.1,
+    "status": {
+      "residentId": "r223",
+      "state": "safe",
+      "withPeople": [
+        "r221",
+        "r222",
+        "r224"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 1.3,
+    "status": {
+      "residentId": "r030",
+      "state": "safe",
+      "withPeople": [
+        "r031"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 1.6,
+    "status": {
+      "residentId": "r024",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 1.6,
+    "status": {
+      "residentId": "r169",
+      "state": "safe",
+      "withPeople": [
+        "r168"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 1.7,
+    "status": {
+      "residentId": "r335",
+      "state": "safe",
+      "withPeople": [
+        "r336"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 2.1,
+    "status": {
+      "residentId": "r180",
+      "state": "safe",
+      "withPeople": [
+        "r179"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 2.1,
+    "status": {
+      "residentId": "r277",
+      "state": "safe",
+      "withPeople": [
+        "r274",
+        "r275",
+        "r276"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 2.5,
+    "status": {
+      "residentId": "r249",
+      "state": "safe",
+      "withPeople": [
+        "r247",
+        "r248"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 2.6,
+    "status": {
+      "residentId": "r070",
+      "state": "safe",
+      "withPeople": [
+        "r071",
+        "r072",
+        "r073"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 2.6,
+    "status": {
+      "residentId": "r234",
+      "state": "safe",
+      "withPeople": [
+        "r233",
+        "r235",
+        "r236"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 3.1,
+    "status": {
+      "residentId": "r264",
+      "state": "safe",
+      "withPeople": [
+        "r260",
+        "r261",
+        "r262",
+        "r263"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 3.4,
+    "status": {
+      "residentId": "r101",
+      "state": "safe",
+      "withPeople": [
+        "r099",
+        "r100"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 3.4,
+    "status": {
+      "residentId": "r106",
+      "state": "safe",
+      "withPeople": [
+        "r105",
+        "r107",
+        "r108",
+        "r109"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 3.6,
+    "status": {
+      "residentId": "r294",
+      "state": "safe",
+      "withPeople": [
+        "r292",
+        "r293",
+        "r295"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 3.7,
+    "status": {
+      "residentId": "r111",
+      "state": "safe",
+      "withPeople": [
+        "r112"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 3.8,
+    "status": {
+      "residentId": "r282",
+      "state": "safe",
+      "withPeople": [
+        "r281"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 4.1,
+    "status": {
+      "residentId": "r211",
+      "state": "safe",
+      "withPeople": [
+        "r208",
+        "r209",
+        "r210",
+        "r212"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 4.3,
+    "status": {
+      "residentId": "r051",
+      "state": "safe",
+      "withPeople": [
+        "r050"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 4.7,
+    "status": {
+      "residentId": "r333",
+      "state": "safe",
+      "withPeople": [
+        "r334"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 4.9,
+    "status": {
+      "residentId": "r166",
+      "state": "safe",
+      "withPeople": [
+        "r167"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5,
+    "status": {
+      "residentId": "r059",
+      "state": "safe",
+      "withPeople": [
+        "r060"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5,
+    "status": {
+      "residentId": "r298",
+      "state": "safe",
+      "withPeople": [
+        "r297",
+        "r299"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5.1,
+    "status": {
+      "residentId": "r219",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5.3,
+    "status": {
+      "residentId": "r212",
+      "state": "safe",
+      "withPeople": [
+        "r208",
+        "r209",
+        "r210",
+        "r211"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5.3,
+    "status": {
+      "residentId": "r226",
+      "state": "safe",
+      "withPeople": [
+        "r225",
+        "r227"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5.5,
+    "status": {
+      "residentId": "r254",
+      "state": "safe",
+      "withPeople": [
+        "r252",
+        "r253",
+        "r255",
+        "r256"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5.6,
+    "status": {
+      "residentId": "r158",
+      "state": "safe",
+      "withPeople": [
+        "r159"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5.6,
+    "status": {
+      "residentId": "r308",
+      "state": "safe",
+      "withPeople": [
+        "r305",
+        "r306",
+        "r307"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 5.7,
+    "status": {
+      "residentId": "r117",
+      "state": "injured",
+      "withPeople": [
+        "r115",
+        "r116",
+        "r118"
+      ],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 5.7,
+    "status": {
+      "residentId": "r289",
+      "state": "safe",
+      "withPeople": [
+        "r287",
+        "r288",
+        "r290",
+        "r291"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 6.1,
+    "status": {
+      "residentId": "r201",
+      "state": "safe",
+      "withPeople": [
+        "r198",
+        "r199",
+        "r200",
+        "r202"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 6.3,
+    "status": {
+      "residentId": "r001",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 6.7,
+    "status": {
+      "residentId": "r140",
+      "state": "safe",
+      "withPeople": [
+        "r141"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 6.7,
+    "status": {
+      "residentId": "r202",
+      "state": "safe",
+      "withPeople": [
+        "r198",
+        "r199",
+        "r200",
+        "r201"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 7.2,
+    "status": {
+      "residentId": "r013",
+      "state": "safe",
+      "withPeople": [
+        "r012",
+        "r014"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 7.5,
+    "status": {
+      "residentId": "r129",
+      "state": "safe",
+      "withPeople": [
+        "r127",
+        "r128"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 7.5,
+    "status": {
+      "residentId": "r215",
+      "state": "safe",
+      "withPeople": [
+        "r216",
+        "r217",
+        "r218"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 7.5,
+    "status": {
+      "residentId": "r337",
+      "state": "safe",
+      "withPeople": [
+        "r338",
+        "r339"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 7.6,
+    "status": {
+      "residentId": "r203",
+      "state": "safe",
+      "withPeople": [
+        "r204"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 7.7,
+    "status": {
+      "residentId": "r079",
+      "state": "safe",
+      "withPeople": [
+        "r080",
+        "r081",
+        "r082"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 7.7,
+    "status": {
+      "residentId": "r296",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 8.2,
+    "status": {
+      "residentId": "r039",
+      "state": "safe",
+      "withPeople": [
+        "r040",
+        "r041",
+        "r042",
+        "r043"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 8.2,
+    "status": {
+      "residentId": "r071",
+      "state": "safe",
+      "withPeople": [
+        "r070",
+        "r072",
+        "r073"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 8.5,
+    "status": {
+      "residentId": "r097",
+      "state": "safe",
+      "withPeople": [
+        "r094",
+        "r095",
+        "r096",
+        "r098"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 8.5,
+    "status": {
+      "residentId": "r209",
+      "state": "safe",
+      "withPeople": [
+        "r208",
+        "r210",
+        "r211",
+        "r212"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 8.8,
+    "status": {
+      "residentId": "r251",
+      "state": "safe",
+      "withPeople": [
+        "r250"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.1,
+    "status": {
+      "residentId": "r336",
+      "state": "safe",
+      "withPeople": [
+        "r335"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.2,
+    "status": {
+      "residentId": "r084",
+      "state": "safe",
+      "withPeople": [
+        "r083",
+        "r085",
+        "r086"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.3,
+    "status": {
+      "residentId": "r041",
+      "state": "safe",
+      "withPeople": [
+        "r039",
+        "r040",
+        "r042",
+        "r043"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.3,
+    "status": {
+      "residentId": "r156",
+      "state": "safe",
+      "withPeople": [
+        "r155",
+        "r157"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.5,
+    "status": {
+      "residentId": "r123",
+      "state": "safe",
+      "withPeople": [
+        "r121",
+        "r122"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.5,
+    "status": {
+      "residentId": "r208",
+      "state": "safe",
+      "withPeople": [
+        "r209",
+        "r210",
+        "r211",
+        "r212"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.9,
+    "status": {
+      "residentId": "r182",
+      "state": "safe",
+      "withPeople": [
+        "r181"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 9.9,
+    "status": {
+      "residentId": "r316",
+      "state": "safe",
+      "withPeople": [
+        "r317",
+        "r318"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 10.3,
+    "status": {
+      "residentId": "r136",
+      "state": "safe",
+      "withPeople": [
+        "r134",
+        "r135",
+        "r137"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 10.4,
+    "status": {
+      "residentId": "r113",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 10.6,
+    "status": {
+      "residentId": "r056",
+      "state": "unreachable",
+      "withPeople": [
+        "r052",
+        "r053",
+        "r054",
+        "r055"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 10.6,
+    "status": {
+      "residentId": "r220",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 10.7,
+    "status": {
+      "residentId": "r016",
+      "state": "safe",
+      "withPeople": [
+        "r015",
+        "r017",
+        "r018",
+        "r019"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 10.9,
+    "status": {
+      "residentId": "r269",
+      "state": "safe",
+      "withPeople": [
+        "r267",
+        "r268"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 11.4,
+    "status": {
+      "residentId": "r048",
+      "state": "safe",
+      "withPeople": [
+        "r047",
+        "r049"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 11.6,
+    "status": {
+      "residentId": "r165",
+      "state": "safe",
+      "withPeople": [
+        "r164"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 12.3,
+    "status": {
+      "residentId": "r304",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 12.5,
+    "status": {
+      "residentId": "r217",
+      "state": "safe",
+      "withPeople": [
+        "r215",
+        "r216",
+        "r218"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 12.7,
+    "status": {
+      "residentId": "r237",
+      "state": "safe",
+      "withPeople": [
+        "r238"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 12.7,
+    "status": {
+      "residentId": "r315",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 12.8,
+    "status": {
+      "residentId": "r205",
+      "state": "injured",
+      "withPeople": [
+        "r206"
+      ],
+      "trappedCount": 0,
+      "note": "Twisted ankle"
+    }
+  },
+  {
+    "t": 12.9,
+    "status": {
+      "residentId": "r043",
+      "state": "safe",
+      "withPeople": [
+        "r039",
+        "r040",
+        "r041",
+        "r042"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 12.9,
+    "status": {
+      "residentId": "r181",
+      "state": "safe",
+      "withPeople": [
+        "r182"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 13.1,
+    "status": {
+      "residentId": "r187",
+      "state": "safe",
+      "withPeople": [
+        "r183",
+        "r184",
+        "r185",
+        "r186"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 13.2,
+    "status": {
+      "residentId": "r339",
+      "state": "safe",
+      "withPeople": [
+        "r337",
+        "r338"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 13.4,
+    "status": {
+      "residentId": "r318",
+      "state": "safe",
+      "withPeople": [
+        "r316",
+        "r317"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 13.7,
+    "status": {
+      "residentId": "r262",
+      "state": "safe",
+      "withPeople": [
+        "r260",
+        "r261",
+        "r263",
+        "r264"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 13.7,
+    "status": {
+      "residentId": "r301",
+      "state": "safe",
+      "withPeople": [
+        "r300"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 13.9,
+    "status": {
+      "residentId": "r026",
+      "state": "safe",
+      "withPeople": [
+        "r027",
+        "r028",
+        "r029"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 13.9,
+    "status": {
+      "residentId": "r157",
+      "state": "safe",
+      "withPeople": [
+        "r155",
+        "r156"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 14,
+    "status": {
+      "residentId": "r299",
+      "state": "safe",
+      "withPeople": [
+        "r297",
+        "r298"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 14.1,
+    "status": {
+      "residentId": "r242",
+      "state": "safe",
+      "withPeople": [
+        "r241",
+        "r243",
+        "r244"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 14.2,
+    "status": {
+      "residentId": "r263",
+      "state": "safe",
+      "withPeople": [
+        "r260",
+        "r261",
+        "r262",
+        "r264"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 14.7,
+    "status": {
+      "residentId": "r092",
+      "state": "safe",
+      "withPeople": [
+        "r093"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 14.8,
+    "status": {
+      "residentId": "r093",
+      "state": "safe",
+      "withPeople": [
+        "r092"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 15.3,
+    "status": {
+      "residentId": "r150",
+      "state": "safe",
+      "withPeople": [
+        "r151",
+        "r152",
+        "r153",
+        "r154"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 15.5,
+    "status": {
+      "residentId": "r148",
+      "state": "safe",
+      "withPeople": [
+        "r149"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 15.6,
+    "status": {
+      "residentId": "r085",
+      "state": "safe",
+      "withPeople": [
+        "r083",
+        "r084",
+        "r086"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 15.7,
+    "status": {
+      "residentId": "r122",
+      "state": "safe",
+      "withPeople": [
+        "r121",
+        "r123"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 15.8,
+    "status": {
+      "residentId": "r146",
+      "state": "safe",
+      "withPeople": [
+        "r144",
+        "r145"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 15.9,
+    "status": {
+      "residentId": "r163",
+      "state": "safe",
+      "withPeople": [
+        "r162"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 16,
+    "status": {
+      "residentId": "r141",
+      "state": "safe",
+      "withPeople": [
+        "r140"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 16.3,
+    "status": {
+      "residentId": "r105",
+      "state": "safe",
+      "withPeople": [
+        "r106",
+        "r107",
+        "r108",
+        "r109"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 16.6,
+    "status": {
+      "residentId": "r309",
+      "state": "safe",
+      "withPeople": [
+        "r310",
+        "r311"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 16.9,
+    "status": {
+      "residentId": "r138",
+      "state": "safe",
+      "withPeople": [
+        "r139"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17,
+    "status": {
+      "residentId": "r108",
+      "state": "safe",
+      "withPeople": [
+        "r105",
+        "r106",
+        "r107",
+        "r109"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.1,
+    "status": {
+      "residentId": "r271",
+      "state": "safe",
+      "withPeople": [
+        "r270"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.3,
+    "status": {
+      "residentId": "r126",
+      "state": "safe",
+      "withPeople": [
+        "r125"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.3,
+    "status": {
+      "residentId": "r323",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.6,
+    "status": {
+      "residentId": "r167",
+      "state": "safe",
+      "withPeople": [
+        "r166"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.6,
+    "status": {
+      "residentId": "r170",
+      "state": "safe",
+      "withPeople": [
+        "r171",
+        "r172"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.6,
+    "status": {
+      "residentId": "r325",
+      "state": "safe",
+      "withPeople": [
+        "r324"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.9,
+    "status": {
+      "residentId": "r224",
+      "state": "safe",
+      "withPeople": [
+        "r221",
+        "r222",
+        "r223"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 17.9,
+    "status": {
+      "residentId": "r319",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 18,
+    "status": {
+      "residentId": "r050",
+      "state": "safe",
+      "withPeople": [
+        "r051"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 18,
+    "status": {
+      "residentId": "r082",
+      "state": "safe",
+      "withPeople": [
+        "r079",
+        "r080",
+        "r081"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 18.3,
+    "status": {
+      "residentId": "r174",
+      "state": "safe",
+      "withPeople": [
+        "r173"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 18.4,
+    "status": {
+      "residentId": "r102",
+      "state": "safe",
+      "withPeople": [
+        "r103"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 18.4,
+    "status": {
+      "residentId": "r125",
+      "state": "safe",
+      "withPeople": [
+        "r126"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 19.2,
+    "status": {
+      "residentId": "r124",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 19.3,
+    "status": {
+      "residentId": "r240",
+      "state": "safe",
+      "withPeople": [
+        "r239"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 19.5,
+    "status": {
+      "residentId": "r053",
+      "state": "unreachable",
+      "withPeople": [
+        "r052",
+        "r054",
+        "r055",
+        "r056"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 19.5,
+    "status": {
+      "residentId": "r099",
+      "state": "safe",
+      "withPeople": [
+        "r100",
+        "r101"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 19.6,
+    "status": {
+      "residentId": "r241",
+      "state": "safe",
+      "withPeople": [
+        "r242",
+        "r243",
+        "r244"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 19.8,
+    "status": {
+      "residentId": "r128",
+      "state": "safe",
+      "withPeople": [
+        "r127",
+        "r129"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 19.9,
+    "status": {
+      "residentId": "r072",
+      "state": "safe",
+      "withPeople": [
+        "r070",
+        "r071",
+        "r073"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 19.9,
+    "status": {
+      "residentId": "r179",
+      "state": "safe",
+      "withPeople": [
+        "r180"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 20.1,
+    "status": {
+      "residentId": "r206",
+      "state": "safe",
+      "withPeople": [
+        "r205"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 20.1,
+    "status": {
+      "residentId": "r329",
+      "state": "safe",
+      "withPeople": [
+        "r328"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 20.3,
+    "status": {
+      "residentId": "r207",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 20.3,
+    "status": {
+      "residentId": "r238",
+      "state": "injured",
+      "withPeople": [
+        "r237"
+      ],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 20.4,
+    "status": {
+      "residentId": "r023",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 20.8,
+    "status": {
+      "residentId": "r022",
+      "state": "unreachable",
+      "withPeople": [
+        "r020",
+        "r021"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 20.8,
+    "status": {
+      "residentId": "r162",
+      "state": "safe",
+      "withPeople": [
+        "r163"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 20.9,
+    "status": {
+      "residentId": "r305",
+      "state": "safe",
+      "withPeople": [
+        "r306",
+        "r307",
+        "r308"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 21.2,
+    "status": {
+      "residentId": "r231",
+      "state": "safe",
+      "withPeople": [
+        "r228",
+        "r229",
+        "r230"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 21.3,
+    "status": {
+      "residentId": "r176",
+      "state": "safe",
+      "withPeople": [
+        "r175",
+        "r177",
+        "r178"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 21.9,
+    "status": {
+      "residentId": "r330",
+      "state": "safe",
+      "withPeople": [
+        "r331",
+        "r332"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 22.5,
+    "status": {
+      "residentId": "r120",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 22.9,
+    "status": {
+      "residentId": "r098",
+      "state": "safe",
+      "withPeople": [
+        "r094",
+        "r095",
+        "r096",
+        "r097"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 23.2,
+    "status": {
+      "residentId": "r198",
+      "state": "safe",
+      "withPeople": [
+        "r199",
+        "r200",
+        "r201",
+        "r202"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 23.2,
+    "status": {
+      "residentId": "r230",
+      "state": "safe",
+      "withPeople": [
+        "r228",
+        "r229",
+        "r231"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 23.4,
+    "status": {
+      "residentId": "r131",
+      "state": "safe",
+      "withPeople": [
+        "r130",
+        "r132",
+        "r133"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 23.8,
+    "status": {
+      "residentId": "r185",
+      "state": "safe",
+      "withPeople": [
+        "r183",
+        "r184",
+        "r186",
+        "r187"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 24.1,
+    "status": {
+      "residentId": "r114",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 24.1,
+    "status": {
+      "residentId": "r151",
+      "state": "safe",
+      "withPeople": [
+        "r150",
+        "r152",
+        "r153",
+        "r154"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 24.3,
+    "status": {
+      "residentId": "r104",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 24.3,
+    "status": {
+      "residentId": "r134",
+      "state": "safe",
+      "withPeople": [
+        "r135",
+        "r136",
+        "r137"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 24.8,
+    "status": {
+      "residentId": "r067",
+      "state": "safe",
+      "withPeople": [
+        "r065",
+        "r066",
+        "r068"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 24.9,
+    "status": {
+      "residentId": "r188",
+      "state": "safe",
+      "withPeople": [
+        "r189"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 25.2,
+    "status": {
+      "residentId": "r116",
+      "state": "safe",
+      "withPeople": [
+        "r115",
+        "r117",
+        "r118"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 25.3,
+    "status": {
+      "residentId": "r290",
+      "state": "safe",
+      "withPeople": [
+        "r287",
+        "r288",
+        "r289",
+        "r291"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 25.4,
+    "status": {
+      "residentId": "r027",
+      "state": "safe",
+      "withPeople": [
+        "r026",
+        "r028",
+        "r029"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 25.4,
+    "status": {
+      "residentId": "r160",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 25.5,
+    "status": {
+      "residentId": "r115",
+      "state": "safe",
+      "withPeople": [
+        "r116",
+        "r117",
+        "r118"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 25.8,
+    "status": {
+      "residentId": "r235",
+      "state": "safe",
+      "withPeople": [
+        "r233",
+        "r234",
+        "r236"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.1,
+    "status": {
+      "residentId": "r049",
+      "state": "safe",
+      "withPeople": [
+        "r047",
+        "r048"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.1,
+    "status": {
+      "residentId": "r331",
+      "state": "safe",
+      "withPeople": [
+        "r330",
+        "r332"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.3,
+    "status": {
+      "residentId": "r042",
+      "state": "safe",
+      "withPeople": [
+        "r039",
+        "r040",
+        "r041",
+        "r043"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.3,
+    "status": {
+      "residentId": "r107",
+      "state": "safe",
+      "withPeople": [
+        "r105",
+        "r106",
+        "r108",
+        "r109"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.5,
+    "status": {
+      "residentId": "r161",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.5,
+    "status": {
+      "residentId": "r232",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.6,
+    "status": {
+      "residentId": "r143",
+      "state": "safe",
+      "withPeople": [
+        "r142"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.6,
+    "status": {
+      "residentId": "r327",
+      "state": "safe",
+      "withPeople": [
+        "r326"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 26.7,
+    "status": {
+      "residentId": "r300",
+      "state": "safe",
+      "withPeople": [
+        "r301"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 27.4,
+    "status": {
+      "residentId": "r317",
+      "state": "safe",
+      "withPeople": [
+        "r316",
+        "r318"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 27.7,
+    "status": {
+      "residentId": "r078",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 27.7,
+    "status": {
+      "residentId": "r246",
+      "state": "safe",
+      "withPeople": [
+        "r245"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 27.8,
+    "status": {
+      "residentId": "r047",
+      "state": "safe",
+      "withPeople": [
+        "r048",
+        "r049"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 27.8,
+    "status": {
+      "residentId": "r100",
+      "state": "safe",
+      "withPeople": [
+        "r099",
+        "r101"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 28.1,
+    "status": {
+      "residentId": "r321",
+      "state": "safe",
+      "withPeople": [
+        "r320"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 28.3,
+    "status": {
+      "residentId": "r200",
+      "state": "safe",
+      "withPeople": [
+        "r198",
+        "r199",
+        "r201",
+        "r202"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 28.3,
+    "status": {
+      "residentId": "r324",
+      "state": "safe",
+      "withPeople": [
+        "r325"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 28.8,
+    "status": {
+      "residentId": "r213",
+      "state": "safe",
+      "withPeople": [
+        "r214"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 28.8,
+    "status": {
+      "residentId": "r239",
+      "state": "safe",
+      "withPeople": [
+        "r240"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 29.1,
+    "status": {
+      "residentId": "r073",
+      "state": "safe",
+      "withPeople": [
+        "r070",
+        "r071",
+        "r072"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 29.2,
+    "status": {
+      "residentId": "r332",
+      "state": "safe",
+      "withPeople": [
+        "r330",
+        "r331"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 29.4,
+    "status": {
+      "residentId": "r060",
+      "state": "safe",
+      "withPeople": [
+        "r059"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 29.4,
+    "status": {
+      "residentId": "r173",
+      "state": "safe",
+      "withPeople": [
+        "r174"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 29.5,
+    "status": {
+      "residentId": "r127",
+      "state": "safe",
+      "withPeople": [
+        "r128",
+        "r129"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 30.2,
+    "status": {
+      "residentId": "r066",
+      "state": "safe",
+      "withPeople": [
+        "r065",
+        "r067",
+        "r068"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 30.5,
+    "status": {
+      "residentId": "r080",
+      "state": "safe",
+      "withPeople": [
+        "r079",
+        "r081",
+        "r082"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 31.3,
+    "status": {
+      "residentId": "r142",
+      "state": "safe",
+      "withPeople": [
+        "r143"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 31.3,
+    "status": {
+      "residentId": "r149",
+      "state": "safe",
+      "withPeople": [
+        "r148"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 31.6,
+    "status": {
+      "residentId": "r258",
+      "state": "injured",
+      "withPeople": [
+        "r257",
+        "r259"
+      ],
+      "trappedCount": 0,
+      "note": "Cut on arm"
+    }
+  },
+  {
+    "t": 31.7,
+    "status": {
+      "residentId": "r279",
+      "state": "safe",
+      "withPeople": [
+        "r278",
+        "r280"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 31.8,
+    "status": {
+      "residentId": "r028",
+      "state": "safe",
+      "withPeople": [
+        "r026",
+        "r027",
+        "r029"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 31.9,
+    "status": {
+      "residentId": "r087",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 31.9,
+    "status": {
+      "residentId": "r292",
+      "state": "injured",
+      "withPeople": [
+        "r293",
+        "r294",
+        "r295"
+      ],
+      "trappedCount": 0,
+      "note": "Twisted ankle"
+    }
+  },
+  {
+    "t": 32,
+    "status": {
+      "residentId": "r184",
+      "state": "safe",
+      "withPeople": [
+        "r183",
+        "r185",
+        "r186",
+        "r187"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 32,
+    "status": {
+      "residentId": "r274",
+      "state": "safe",
+      "withPeople": [
+        "r275",
+        "r276",
+        "r277"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 32.2,
+    "status": {
+      "residentId": "r225",
+      "state": "safe",
+      "withPeople": [
+        "r226",
+        "r227"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 32.5,
+    "status": {
+      "residentId": "r021",
+      "state": "unreachable",
+      "withPeople": [
+        "r020",
+        "r022"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 33.4,
+    "status": {
+      "residentId": "r008",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 33.4,
+    "status": {
+      "residentId": "r145",
+      "state": "safe",
+      "withPeople": [
+        "r144",
+        "r146"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 33.4,
+    "status": {
+      "residentId": "r268",
+      "state": "safe",
+      "withPeople": [
+        "r267",
+        "r269"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 33.4,
+    "status": {
+      "residentId": "r297",
+      "state": "safe",
+      "withPeople": [
+        "r298",
+        "r299"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 34.2,
+    "status": {
+      "residentId": "r334",
+      "state": "safe",
+      "withPeople": [
+        "r333"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 34.4,
+    "status": {
+      "residentId": "r103",
+      "state": "safe",
+      "withPeople": [
+        "r102"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 34.7,
+    "status": {
+      "residentId": "r065",
+      "state": "safe",
+      "withPeople": [
+        "r066",
+        "r067",
+        "r068"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 34.8,
+    "status": {
+      "residentId": "r256",
+      "state": "safe",
+      "withPeople": [
+        "r252",
+        "r253",
+        "r254",
+        "r255"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 34.9,
+    "status": {
+      "residentId": "r311",
+      "state": "safe",
+      "withPeople": [
+        "r309",
+        "r310"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35,
+    "status": {
+      "residentId": "r012",
+      "state": "safe",
+      "withPeople": [
+        "r013",
+        "r014"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35,
+    "status": {
+      "residentId": "r081",
+      "state": "safe",
+      "withPeople": [
+        "r079",
+        "r080",
+        "r082"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35,
+    "status": {
+      "residentId": "r121",
+      "state": "safe",
+      "withPeople": [
+        "r122",
+        "r123"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35.1,
+    "status": {
+      "residentId": "r244",
+      "state": "safe",
+      "withPeople": [
+        "r241",
+        "r242",
+        "r243"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35.1,
+    "status": {
+      "residentId": "r284",
+      "state": "safe",
+      "withPeople": [
+        "r285",
+        "r286"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35.2,
+    "status": {
+      "residentId": "r247",
+      "state": "safe",
+      "withPeople": [
+        "r248",
+        "r249"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35.3,
+    "status": {
+      "residentId": "r003",
+      "state": "safe",
+      "withPeople": [
+        "r002",
+        "r004",
+        "r005",
+        "r006"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35.4,
+    "status": {
+      "residentId": "r119",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 35.7,
+    "status": {
+      "residentId": "r245",
+      "state": "safe",
+      "withPeople": [
+        "r246"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36,
+    "status": {
+      "residentId": "r112",
+      "state": "safe",
+      "withPeople": [
+        "r111"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36,
+    "status": {
+      "residentId": "r257",
+      "state": "safe",
+      "withPeople": [
+        "r258",
+        "r259"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36.2,
+    "status": {
+      "residentId": "r034",
+      "state": "trapped",
+      "withPeople": [
+        "r035",
+        "r036",
+        "r037",
+        "r038"
+      ],
+      "trappedCount": 5,
+      "note": "Stairwell blocked, cannot get out"
+    }
+  },
+  {
+    "t": 36.2,
+    "status": {
+      "residentId": "r133",
+      "state": "safe",
+      "withPeople": [
+        "r130",
+        "r131",
+        "r132"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36.3,
+    "status": {
+      "residentId": "r267",
+      "state": "safe",
+      "withPeople": [
+        "r268",
+        "r269"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36.8,
+    "status": {
+      "residentId": "r018",
+      "state": "safe",
+      "withPeople": [
+        "r015",
+        "r016",
+        "r017",
+        "r019"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36.9,
+    "status": {
+      "residentId": "r109",
+      "state": "safe",
+      "withPeople": [
+        "r105",
+        "r106",
+        "r107",
+        "r108"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36.9,
+    "status": {
+      "residentId": "r164",
+      "state": "safe",
+      "withPeople": [
+        "r165"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 36.9,
+    "status": {
+      "residentId": "r314",
+      "state": "safe",
+      "withPeople": [
+        "r312",
+        "r313"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37,
+    "status": {
+      "residentId": "r132",
+      "state": "safe",
+      "withPeople": [
+        "r130",
+        "r131",
+        "r133"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37,
+    "status": {
+      "residentId": "r287",
+      "state": "safe",
+      "withPeople": [
+        "r288",
+        "r289",
+        "r290",
+        "r291"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37.2,
+    "status": {
+      "residentId": "r214",
+      "state": "safe",
+      "withPeople": [
+        "r213"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37.3,
+    "status": {
+      "residentId": "r252",
+      "state": "safe",
+      "withPeople": [
+        "r253",
+        "r254",
+        "r255",
+        "r256"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37.4,
+    "status": {
+      "residentId": "r340",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37.5,
+    "status": {
+      "residentId": "r195",
+      "state": "safe",
+      "withPeople": [
+        "r194",
+        "r196",
+        "r197"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37.5,
+    "status": {
+      "residentId": "r280",
+      "state": "safe",
+      "withPeople": [
+        "r278",
+        "r279"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37.6,
+    "status": {
+      "residentId": "r172",
+      "state": "injured",
+      "withPeople": [
+        "r170",
+        "r171"
+      ],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 37.6,
+    "status": {
+      "residentId": "r260",
+      "state": "safe",
+      "withPeople": [
+        "r261",
+        "r262",
+        "r263",
+        "r264"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 37.7,
+    "status": {
+      "residentId": "r199",
+      "state": "safe",
+      "withPeople": [
+        "r198",
+        "r200",
+        "r201",
+        "r202"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38,
+    "status": {
+      "residentId": "r285",
+      "state": "safe",
+      "withPeople": [
+        "r284",
+        "r286"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.1,
+    "status": {
+      "residentId": "r328",
+      "state": "injured",
+      "withPeople": [
+        "r329"
+      ],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 38.2,
+    "status": {
+      "residentId": "r058",
+      "state": "safe",
+      "withPeople": [
+        "r057"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.2,
+    "status": {
+      "residentId": "r222",
+      "state": "safe",
+      "withPeople": [
+        "r221",
+        "r223",
+        "r224"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.4,
+    "status": {
+      "residentId": "r089",
+      "state": "safe",
+      "withPeople": [
+        "r090",
+        "r091"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.4,
+    "status": {
+      "residentId": "r191",
+      "state": "safe",
+      "withPeople": [
+        "r192",
+        "r193"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.4,
+    "status": {
+      "residentId": "r204",
+      "state": "safe",
+      "withPeople": [
+        "r203"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.5,
+    "status": {
+      "residentId": "r009",
+      "state": "trapped",
+      "withPeople": [
+        "r010",
+        "r011"
+      ],
+      "trappedCount": 3,
+      "note": "Stairwell blocked, cannot get out"
+    }
+  },
+  {
+    "t": 38.5,
+    "status": {
+      "residentId": "r236",
+      "state": "safe",
+      "withPeople": [
+        "r233",
+        "r234",
+        "r235"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.5,
+    "status": {
+      "residentId": "r303",
+      "state": "safe",
+      "withPeople": [
+        "r302"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.6,
+    "status": {
+      "residentId": "r004",
+      "state": "safe",
+      "withPeople": [
+        "r002",
+        "r003",
+        "r005",
+        "r006"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.7,
+    "status": {
+      "residentId": "r183",
+      "state": "safe",
+      "withPeople": [
+        "r184",
+        "r185",
+        "r186",
+        "r187"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 38.8,
+    "status": {
+      "residentId": "r218",
+      "state": "safe",
+      "withPeople": [
+        "r215",
+        "r216",
+        "r217"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 39,
+    "status": {
+      "residentId": "r144",
+      "state": "safe",
+      "withPeople": [
+        "r145",
+        "r146"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 39.1,
+    "status": {
+      "residentId": "r313",
+      "state": "safe",
+      "withPeople": [
+        "r312",
+        "r314"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 39.7,
+    "status": {
+      "residentId": "r032",
+      "state": "safe",
+      "withPeople": [
+        "r033"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 39.8,
+    "status": {
+      "residentId": "r083",
+      "state": "safe",
+      "withPeople": [
+        "r084",
+        "r085",
+        "r086"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 39.9,
+    "status": {
+      "residentId": "r189",
+      "state": "safe",
+      "withPeople": [
+        "r188"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 40.2,
+    "status": {
+      "residentId": "r130",
+      "state": "injured",
+      "withPeople": [
+        "r131",
+        "r132",
+        "r133"
+      ],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 40.3,
+    "status": {
+      "residentId": "r005",
+      "state": "safe",
+      "withPeople": [
+        "r002",
+        "r003",
+        "r004",
+        "r006"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 40.3,
+    "status": {
+      "residentId": "r276",
+      "state": "safe",
+      "withPeople": [
+        "r274",
+        "r275",
+        "r277"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 40.4,
+    "status": {
+      "residentId": "r216",
+      "state": "safe",
+      "withPeople": [
+        "r215",
+        "r217",
+        "r218"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 40.5,
+    "status": {
+      "residentId": "r283",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 40.6,
+    "status": {
+      "residentId": "r175",
+      "state": "safe",
+      "withPeople": [
+        "r176",
+        "r177",
+        "r178"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 40.8,
+    "status": {
+      "residentId": "r074",
+      "state": "trapped",
+      "withPeople": [
+        "r075",
+        "r076",
+        "r077"
+      ],
+      "trappedCount": 4,
+      "note": "Stairwell blocked, cannot get out"
+    }
+  },
+  {
+    "t": 41,
+    "status": {
+      "residentId": "r291",
+      "state": "safe",
+      "withPeople": [
+        "r287",
+        "r288",
+        "r289",
+        "r290"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 41.1,
+    "status": {
+      "residentId": "r229",
+      "state": "injured",
+      "withPeople": [
+        "r228",
+        "r230",
+        "r231"
+      ],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 41.3,
+    "status": {
+      "residentId": "r178",
+      "state": "safe",
+      "withPeople": [
+        "r175",
+        "r176",
+        "r177"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 41.6,
+    "status": {
+      "residentId": "r118",
+      "state": "safe",
+      "withPeople": [
+        "r115",
+        "r116",
+        "r117"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 41.7,
+    "status": {
+      "residentId": "r171",
+      "state": "safe",
+      "withPeople": [
+        "r170",
+        "r172"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42,
+    "status": {
+      "residentId": "r091",
+      "state": "safe",
+      "withPeople": [
+        "r089",
+        "r090"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42,
+    "status": {
+      "residentId": "r228",
+      "state": "safe",
+      "withPeople": [
+        "r229",
+        "r230",
+        "r231"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42.2,
+    "status": {
+      "residentId": "r014",
+      "state": "safe",
+      "withPeople": [
+        "r012",
+        "r013"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42.2,
+    "status": {
+      "residentId": "r273",
+      "state": "safe",
+      "withPeople": [
+        "r272"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42.3,
+    "status": {
+      "residentId": "r137",
+      "state": "safe",
+      "withPeople": [
+        "r134",
+        "r135",
+        "r136"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42.4,
+    "status": {
+      "residentId": "r090",
+      "state": "safe",
+      "withPeople": [
+        "r089",
+        "r091"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42.7,
+    "status": {
+      "residentId": "r015",
+      "state": "safe",
+      "withPeople": [
+        "r016",
+        "r017",
+        "r018",
+        "r019"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 42.8,
+    "status": {
+      "residentId": "r250",
+      "state": "safe",
+      "withPeople": [
+        "r251"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 43,
+    "status": {
+      "residentId": "r302",
+      "state": "safe",
+      "withPeople": [
+        "r303"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 43.3,
+    "status": {
+      "residentId": "r288",
+      "state": "safe",
+      "withPeople": [
+        "r287",
+        "r289",
+        "r290",
+        "r291"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 43.5,
+    "status": {
+      "residentId": "r031",
+      "state": "safe",
+      "withPeople": [
+        "r030"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 43.6,
+    "status": {
+      "residentId": "r177",
+      "state": "safe",
+      "withPeople": [
+        "r175",
+        "r176",
+        "r178"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 44,
+    "status": {
+      "residentId": "r025",
+      "state": "trapped",
+      "withPeople": [],
+      "trappedCount": 1,
+      "note": "Stairwell blocked, cannot get out"
+    }
+  },
+  {
+    "t": 44,
+    "status": {
+      "residentId": "r168",
+      "state": "safe",
+      "withPeople": [
+        "r169"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 44.4,
+    "status": {
+      "residentId": "r221",
+      "state": "injured",
+      "withPeople": [
+        "r222",
+        "r223",
+        "r224"
+      ],
+      "trappedCount": 0,
+      "note": "Cut on arm"
+    }
+  },
+  {
+    "t": 44.8,
+    "status": {
+      "residentId": "r248",
+      "state": "safe",
+      "withPeople": [
+        "r247",
+        "r249"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 45.4,
+    "status": {
+      "residentId": "r261",
+      "state": "safe",
+      "withPeople": [
+        "r260",
+        "r262",
+        "r263",
+        "r264"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 45.5,
+    "status": {
+      "residentId": "r310",
+      "state": "safe",
+      "withPeople": [
+        "r309",
+        "r311"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 45.9,
+    "status": {
+      "residentId": "r196",
+      "state": "safe",
+      "withPeople": [
+        "r194",
+        "r195",
+        "r197"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 45.9,
+    "status": {
+      "residentId": "r253",
+      "state": "safe",
+      "withPeople": [
+        "r252",
+        "r254",
+        "r255",
+        "r256"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46,
+    "status": {
+      "residentId": "r155",
+      "state": "safe",
+      "withPeople": [
+        "r156",
+        "r157"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46.1,
+    "status": {
+      "residentId": "r017",
+      "state": "safe",
+      "withPeople": [
+        "r015",
+        "r016",
+        "r018",
+        "r019"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46.6,
+    "status": {
+      "residentId": "r293",
+      "state": "safe",
+      "withPeople": [
+        "r292",
+        "r294",
+        "r295"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46.7,
+    "status": {
+      "residentId": "r186",
+      "state": "safe",
+      "withPeople": [
+        "r183",
+        "r184",
+        "r185",
+        "r187"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46.7,
+    "status": {
+      "residentId": "r255",
+      "state": "safe",
+      "withPeople": [
+        "r252",
+        "r253",
+        "r254",
+        "r256"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46.8,
+    "status": {
+      "residentId": "r057",
+      "state": "safe",
+      "withPeople": [
+        "r058"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46.9,
+    "status": {
+      "residentId": "r192",
+      "state": "safe",
+      "withPeople": [
+        "r191",
+        "r193"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 46.9,
+    "status": {
+      "residentId": "r326",
+      "state": "safe",
+      "withPeople": [
+        "r327"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 47.3,
+    "status": {
+      "residentId": "r086",
+      "state": "safe",
+      "withPeople": [
+        "r083",
+        "r084",
+        "r085"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 47.3,
+    "status": {
+      "residentId": "r094",
+      "state": "safe",
+      "withPeople": [
+        "r095",
+        "r096",
+        "r097",
+        "r098"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 47.4,
+    "status": {
+      "residentId": "r095",
+      "state": "safe",
+      "withPeople": [
+        "r094",
+        "r096",
+        "r097",
+        "r098"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 47.7,
+    "status": {
+      "residentId": "r194",
+      "state": "injured",
+      "withPeople": [
+        "r195",
+        "r196",
+        "r197"
+      ],
+      "trappedCount": 0,
+      "note": "Cut on arm"
+    }
+  },
+  {
+    "t": 47.7,
+    "status": {
+      "residentId": "r259",
+      "state": "safe",
+      "withPeople": [
+        "r257",
+        "r258"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 47.7,
+    "status": {
+      "residentId": "r338",
+      "state": "safe",
+      "withPeople": [
+        "r337",
+        "r339"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 48.2,
+    "status": {
+      "residentId": "r020",
+      "state": "unreachable",
+      "withPeople": [
+        "r021",
+        "r022"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 48.7,
+    "status": {
+      "residentId": "r152",
+      "state": "safe",
+      "withPeople": [
+        "r150",
+        "r151",
+        "r153",
+        "r154"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 48.9,
+    "status": {
+      "residentId": "r233",
+      "state": "safe",
+      "withPeople": [
+        "r234",
+        "r235",
+        "r236"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 49,
+    "status": {
+      "residentId": "r019",
+      "state": "safe",
+      "withPeople": [
+        "r015",
+        "r016",
+        "r017",
+        "r018"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 49.1,
+    "status": {
+      "residentId": "r295",
+      "state": "safe",
+      "withPeople": [
+        "r292",
+        "r293",
+        "r294"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 49.2,
+    "status": {
+      "residentId": "r147",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 49.6,
+    "status": {
+      "residentId": "r033",
+      "state": "safe",
+      "withPeople": [
+        "r032"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 49.6,
+    "status": {
+      "residentId": "r306",
+      "state": "safe",
+      "withPeople": [
+        "r305",
+        "r307",
+        "r308"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 50,
+    "status": {
+      "residentId": "r154",
+      "state": "safe",
+      "withPeople": [
+        "r150",
+        "r151",
+        "r152",
+        "r153"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 50.1,
+    "status": {
+      "residentId": "r272",
+      "state": "safe",
+      "withPeople": [
+        "r273"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 50.2,
+    "status": {
+      "residentId": "r002",
+      "state": "safe",
+      "withPeople": [
+        "r003",
+        "r004",
+        "r005",
+        "r006"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 50.4,
+    "status": {
+      "residentId": "r139",
+      "state": "safe",
+      "withPeople": [
+        "r138"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 50.7,
+    "status": {
+      "residentId": "r135",
+      "state": "safe",
+      "withPeople": [
+        "r134",
+        "r136",
+        "r137"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 51.2,
+    "status": {
+      "residentId": "r110",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 51.2,
+    "status": {
+      "residentId": "r190",
+      "state": "injured",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 51.3,
+    "status": {
+      "residentId": "r096",
+      "state": "safe",
+      "withPeople": [
+        "r094",
+        "r095",
+        "r097",
+        "r098"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 51.6,
+    "status": {
+      "residentId": "r052",
+      "state": "unreachable",
+      "withPeople": [
+        "r053",
+        "r054",
+        "r055",
+        "r056"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 51.8,
+    "status": {
+      "residentId": "r061",
+      "state": "trapped",
+      "withPeople": [
+        "r062",
+        "r063",
+        "r064"
+      ],
+      "trappedCount": 4,
+      "note": "Stairwell blocked, cannot get out"
+    }
+  },
+  {
+    "t": 52.1,
+    "status": {
+      "residentId": "r040",
+      "state": "safe",
+      "withPeople": [
+        "r039",
+        "r041",
+        "r042",
+        "r043"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 52.3,
+    "status": {
+      "residentId": "r006",
+      "state": "safe",
+      "withPeople": [
+        "r002",
+        "r003",
+        "r004",
+        "r005"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 52.3,
+    "status": {
+      "residentId": "r312",
+      "state": "safe",
+      "withPeople": [
+        "r313",
+        "r314"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 52.3,
+    "status": {
+      "residentId": "r322",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 52.7,
+    "status": {
+      "residentId": "r054",
+      "state": "unreachable",
+      "withPeople": [
+        "r052",
+        "r053",
+        "r055",
+        "r056"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 52.8,
+    "status": {
+      "residentId": "r088",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53,
+    "status": {
+      "residentId": "r320",
+      "state": "safe",
+      "withPeople": [
+        "r321"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.1,
+    "status": {
+      "residentId": "r153",
+      "state": "safe",
+      "withPeople": [
+        "r150",
+        "r151",
+        "r152",
+        "r154"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.1,
+    "status": {
+      "residentId": "r270",
+      "state": "safe",
+      "withPeople": [
+        "r271"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.2,
+    "status": {
+      "residentId": "r210",
+      "state": "safe",
+      "withPeople": [
+        "r208",
+        "r209",
+        "r211",
+        "r212"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.4,
+    "status": {
+      "residentId": "r278",
+      "state": "safe",
+      "withPeople": [
+        "r279",
+        "r280"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.5,
+    "status": {
+      "residentId": "r069",
+      "state": "safe",
+      "withPeople": [],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.5,
+    "status": {
+      "residentId": "r243",
+      "state": "safe",
+      "withPeople": [
+        "r241",
+        "r242",
+        "r244"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.8,
+    "status": {
+      "residentId": "r029",
+      "state": "safe",
+      "withPeople": [
+        "r026",
+        "r027",
+        "r028"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.8,
+    "status": {
+      "residentId": "r044",
+      "state": "trapped",
+      "withPeople": [
+        "r045",
+        "r046"
+      ],
+      "trappedCount": 3,
+      "note": "Stairwell blocked, cannot get out"
+    }
+  },
+  {
+    "t": 53.8,
+    "status": {
+      "residentId": "r159",
+      "state": "safe",
+      "withPeople": [
+        "r158"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.8,
+    "status": {
+      "residentId": "r275",
+      "state": "safe",
+      "withPeople": [
+        "r274",
+        "r276",
+        "r277"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 53.9,
+    "status": {
+      "residentId": "r265",
+      "state": "injured",
+      "withPeople": [
+        "r266"
+      ],
+      "trappedCount": 0,
+      "note": "Hit by falling plaster"
+    }
+  },
+  {
+    "t": 54,
+    "status": {
+      "residentId": "r286",
+      "state": "safe",
+      "withPeople": [
+        "r284",
+        "r285"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 54.1,
+    "status": {
+      "residentId": "r307",
+      "state": "safe",
+      "withPeople": [
+        "r305",
+        "r306",
+        "r308"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 54.2,
+    "status": {
+      "residentId": "r068",
+      "state": "safe",
+      "withPeople": [
+        "r065",
+        "r066",
+        "r067"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 54.5,
+    "status": {
+      "residentId": "r055",
+      "state": "unreachable",
+      "withPeople": [
+        "r052",
+        "r053",
+        "r054",
+        "r056"
+      ],
+      "trappedCount": 0,
+      "note": "No answer after 3 attempts"
+    }
+  },
+  {
+    "t": 54.5,
+    "status": {
+      "residentId": "r193",
+      "state": "safe",
+      "withPeople": [
+        "r191",
+        "r192"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 54.5,
+    "status": {
+      "residentId": "r197",
+      "state": "safe",
+      "withPeople": [
+        "r194",
+        "r195",
+        "r196"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 54.8,
+    "status": {
+      "residentId": "r266",
+      "state": "safe",
+      "withPeople": [
+        "r265"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  },
+  {
+    "t": 54.9,
+    "status": {
+      "residentId": "r281",
+      "state": "safe",
+      "withPeople": [
+        "r282"
+      ],
+      "trappedCount": 0,
+      "note": ""
+    }
+  }
+]

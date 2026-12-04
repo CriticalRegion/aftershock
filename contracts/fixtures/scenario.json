@@ -1,0 +1,23 @@
+{
+  "judgeResidentId": "r007",
+  "judgeHouseholdId": "h003",
+  "damagedBuildingIds": [
+    "b03",
+    "b05",
+    "b08",
+    "b11"
+  ],
+  "displacedHouseholdIds": [
+    "h003",
+    "h005",
+    "h008",
+    "h011",
+    "h015",
+    "h017",
+    "h020",
+    "h023",
+    "h027",
+    "h029"
+  ],
+  "broadcastBuildingId": "b08"
+}

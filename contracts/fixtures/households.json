@@ -1,0 +1,2071 @@
+[
+  {
+    "id": "h001",
+    "buildingId": "b01",
+    "flat": "Flat 1C",
+    "residentIds": [
+      "r001"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h002",
+    "buildingId": "b02",
+    "flat": "Flat 1D",
+    "residentIds": [
+      "r002",
+      "r003",
+      "r004",
+      "r005",
+      "r006"
+    ],
+    "size": 5,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h003",
+    "buildingId": "b03",
+    "flat": "Flat 1C",
+    "residentIds": [
+      "r007"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h004",
+    "buildingId": "b04",
+    "flat": "Flat 1A",
+    "residentIds": [
+      "r008"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h005",
+    "buildingId": "b05",
+    "flat": "Flat 1C",
+    "residentIds": [
+      "r009",
+      "r010",
+      "r011"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h006",
+    "buildingId": "b06",
+    "flat": "Flat 1C",
+    "residentIds": [
+      "r012",
+      "r013",
+      "r014"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h007",
+    "buildingId": "b07",
+    "flat": "Flat 1A",
+    "residentIds": [
+      "r015",
+      "r016",
+      "r017",
+      "r018",
+      "r019"
+    ],
+    "size": 5,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h008",
+    "buildingId": "b08",
+    "flat": "Flat 1B",
+    "residentIds": [
+      "r020",
+      "r021",
+      "r022"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h009",
+    "buildingId": "b09",
+    "flat": "Flat 1C",
+    "residentIds": [
+      "r023"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h010",
+    "buildingId": "b10",
+    "flat": "Flat 1C",
+    "residentIds": [
+      "r024"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h011",
+    "buildingId": "b11",
+    "flat": "Flat 1D",
+    "residentIds": [
+      "r025"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h012",
+    "buildingId": "b12",
+    "flat": "Flat 1D",
+    "residentIds": [
+      "r026",
+      "r027",
+      "r028",
+      "r029"
+    ],
+    "size": 4,
+    "language": "en",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h013",
+    "buildingId": "b01",
+    "flat": "Flat 2C",
+    "residentIds": [
+      "r030",
+      "r031"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h014",
+    "buildingId": "b02",
+    "flat": "Flat 2D",
+    "residentIds": [
+      "r032",
+      "r033"
+    ],
+    "size": 2,
+    "language": "so",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h015",
+    "buildingId": "b03",
+    "flat": "Flat 2D",
+    "residentIds": [
+      "r034",
+      "r035",
+      "r036",
+      "r037",
+      "r038"
+    ],
+    "size": 5,
+    "language": "en",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h016",
+    "buildingId": "b04",
+    "flat": "Flat 2A",
+    "residentIds": [
+      "r039",
+      "r040",
+      "r041",
+      "r042",
+      "r043"
+    ],
+    "size": 5,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h017",
+    "buildingId": "b05",
+    "flat": "Flat 2D",
+    "residentIds": [
+      "r044",
+      "r045",
+      "r046"
+    ],
+    "size": 3,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h018",
+    "buildingId": "b06",
+    "flat": "Flat 2A",
+    "residentIds": [
+      "r047",
+      "r048",
+      "r049"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h019",
+    "buildingId": "b07",
+    "flat": "Flat 2C",
+    "residentIds": [
+      "r050",
+      "r051"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h020",
+    "buildingId": "b08",
+    "flat": "Flat 2C",
+    "residentIds": [
+      "r052",
+      "r053",
+      "r054",
+      "r055",
+      "r056"
+    ],
+    "size": 5,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h021",
+    "buildingId": "b09",
+    "flat": "Flat 2A",
+    "residentIds": [
+      "r057",
+      "r058"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h022",
+    "buildingId": "b10",
+    "flat": "Flat 2C",
+    "residentIds": [
+      "r059",
+      "r060"
+    ],
+    "size": 2,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h023",
+    "buildingId": "b11",
+    "flat": "Flat 2D",
+    "residentIds": [
+      "r061",
+      "r062",
+      "r063",
+      "r064"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h024",
+    "buildingId": "b12",
+    "flat": "Flat 2A",
+    "residentIds": [
+      "r065",
+      "r066",
+      "r067",
+      "r068"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h025",
+    "buildingId": "b01",
+    "flat": "Flat 3D",
+    "residentIds": [
+      "r069"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h026",
+    "buildingId": "b02",
+    "flat": "Flat 3D",
+    "residentIds": [
+      "r070",
+      "r071",
+      "r072",
+      "r073"
+    ],
+    "size": 4,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h027",
+    "buildingId": "b03",
+    "flat": "Flat 3A",
+    "residentIds": [
+      "r074",
+      "r075",
+      "r076",
+      "r077"
+    ],
+    "size": 4,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h028",
+    "buildingId": "b04",
+    "flat": "Flat 3A",
+    "residentIds": [
+      "r078"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h029",
+    "buildingId": "b05",
+    "flat": "Flat 3B",
+    "residentIds": [
+      "r079",
+      "r080",
+      "r081",
+      "r082"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h030",
+    "buildingId": "b06",
+    "flat": "Flat 3A",
+    "residentIds": [
+      "r083",
+      "r084",
+      "r085",
+      "r086"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h031",
+    "buildingId": "b07",
+    "flat": "Flat 3C",
+    "residentIds": [
+      "r087"
+    ],
+    "size": 1,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h032",
+    "buildingId": "b08",
+    "flat": "Flat 3D",
+    "residentIds": [
+      "r088"
+    ],
+    "size": 1,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h033",
+    "buildingId": "b09",
+    "flat": "Flat 3B",
+    "residentIds": [
+      "r089",
+      "r090",
+      "r091"
+    ],
+    "size": 3,
+    "language": "es",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h034",
+    "buildingId": "b10",
+    "flat": "Flat 3B",
+    "residentIds": [
+      "r092",
+      "r093"
+    ],
+    "size": 2,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h035",
+    "buildingId": "b11",
+    "flat": "Flat 3B",
+    "residentIds": [
+      "r094",
+      "r095",
+      "r096",
+      "r097",
+      "r098"
+    ],
+    "size": 5,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h036",
+    "buildingId": "b12",
+    "flat": "Flat 3A",
+    "residentIds": [
+      "r099",
+      "r100",
+      "r101"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h037",
+    "buildingId": "b01",
+    "flat": "Flat 4B",
+    "residentIds": [
+      "r102",
+      "r103"
+    ],
+    "size": 2,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h038",
+    "buildingId": "b02",
+    "flat": "Flat 4C",
+    "residentIds": [
+      "r104"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h039",
+    "buildingId": "b03",
+    "flat": "Flat 4C",
+    "residentIds": [
+      "r105",
+      "r106",
+      "r107",
+      "r108",
+      "r109"
+    ],
+    "size": 5,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h040",
+    "buildingId": "b04",
+    "flat": "Flat 4C",
+    "residentIds": [
+      "r110"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h041",
+    "buildingId": "b05",
+    "flat": "Flat 4B",
+    "residentIds": [
+      "r111",
+      "r112"
+    ],
+    "size": 2,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h042",
+    "buildingId": "b06",
+    "flat": "Flat 4C",
+    "residentIds": [
+      "r113"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h043",
+    "buildingId": "b07",
+    "flat": "Flat 4C",
+    "residentIds": [
+      "r114"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h044",
+    "buildingId": "b08",
+    "flat": "Flat 4A",
+    "residentIds": [
+      "r115",
+      "r116",
+      "r117",
+      "r118"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h045",
+    "buildingId": "b09",
+    "flat": "Flat 4A",
+    "residentIds": [
+      "r119"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h046",
+    "buildingId": "b10",
+    "flat": "Flat 4B",
+    "residentIds": [
+      "r120"
+    ],
+    "size": 1,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h047",
+    "buildingId": "b11",
+    "flat": "Flat 4A",
+    "residentIds": [
+      "r121",
+      "r122",
+      "r123"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h048",
+    "buildingId": "b12",
+    "flat": "Flat 4B",
+    "residentIds": [
+      "r124"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h049",
+    "buildingId": "b01",
+    "flat": "Flat 5A",
+    "residentIds": [
+      "r125",
+      "r126"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h050",
+    "buildingId": "b02",
+    "flat": "Flat 5A",
+    "residentIds": [
+      "r127",
+      "r128",
+      "r129"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h051",
+    "buildingId": "b03",
+    "flat": "Flat 5B",
+    "residentIds": [
+      "r130",
+      "r131",
+      "r132",
+      "r133"
+    ],
+    "size": 4,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h052",
+    "buildingId": "b04",
+    "flat": "Flat 5D",
+    "residentIds": [
+      "r134",
+      "r135",
+      "r136",
+      "r137"
+    ],
+    "size": 4,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h053",
+    "buildingId": "b05",
+    "flat": "Flat 5B",
+    "residentIds": [
+      "r138",
+      "r139"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h054",
+    "buildingId": "b06",
+    "flat": "Flat 5A",
+    "residentIds": [
+      "r140",
+      "r141"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h055",
+    "buildingId": "b07",
+    "flat": "Flat 5C",
+    "residentIds": [
+      "r142",
+      "r143"
+    ],
+    "size": 2,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h056",
+    "buildingId": "b08",
+    "flat": "Flat 5A",
+    "residentIds": [
+      "r144",
+      "r145",
+      "r146"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h057",
+    "buildingId": "b09",
+    "flat": "Flat 5A",
+    "residentIds": [
+      "r147"
+    ],
+    "size": 1,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h058",
+    "buildingId": "b10",
+    "flat": "Flat 5C",
+    "residentIds": [
+      "r148",
+      "r149"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h059",
+    "buildingId": "b11",
+    "flat": "Flat 5B",
+    "residentIds": [
+      "r150",
+      "r151",
+      "r152",
+      "r153",
+      "r154"
+    ],
+    "size": 5,
+    "language": "so",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h060",
+    "buildingId": "b12",
+    "flat": "Flat 5D",
+    "residentIds": [
+      "r155",
+      "r156",
+      "r157"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h061",
+    "buildingId": "b01",
+    "flat": "Flat 6D",
+    "residentIds": [
+      "r158",
+      "r159"
+    ],
+    "size": 2,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h062",
+    "buildingId": "b02",
+    "flat": "Flat 6D",
+    "residentIds": [
+      "r160"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h063",
+    "buildingId": "b03",
+    "flat": "Flat 6B",
+    "residentIds": [
+      "r161"
+    ],
+    "size": 1,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h064",
+    "buildingId": "b04",
+    "flat": "Flat 6B",
+    "residentIds": [
+      "r162",
+      "r163"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h065",
+    "buildingId": "b05",
+    "flat": "Flat 6D",
+    "residentIds": [
+      "r164",
+      "r165"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h066",
+    "buildingId": "b06",
+    "flat": "Flat 6A",
+    "residentIds": [
+      "r166",
+      "r167"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h067",
+    "buildingId": "b07",
+    "flat": "Flat 6C",
+    "residentIds": [
+      "r168",
+      "r169"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h068",
+    "buildingId": "b08",
+    "flat": "Flat 6B",
+    "residentIds": [
+      "r170",
+      "r171",
+      "r172"
+    ],
+    "size": 3,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h069",
+    "buildingId": "b09",
+    "flat": "Flat 6B",
+    "residentIds": [
+      "r173",
+      "r174"
+    ],
+    "size": 2,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h070",
+    "buildingId": "b10",
+    "flat": "Flat 6C",
+    "residentIds": [
+      "r175",
+      "r176",
+      "r177",
+      "r178"
+    ],
+    "size": 4,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h071",
+    "buildingId": "b11",
+    "flat": "Flat 6D",
+    "residentIds": [
+      "r179",
+      "r180"
+    ],
+    "size": 2,
+    "language": "tr",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h072",
+    "buildingId": "b12",
+    "flat": "Flat 6C",
+    "residentIds": [
+      "r181",
+      "r182"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h073",
+    "buildingId": "b01",
+    "flat": "Flat 7C",
+    "residentIds": [
+      "r183",
+      "r184",
+      "r185",
+      "r186",
+      "r187"
+    ],
+    "size": 5,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h074",
+    "buildingId": "b02",
+    "flat": "Flat 7B",
+    "residentIds": [
+      "r188",
+      "r189"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h075",
+    "buildingId": "b03",
+    "flat": "Flat 7D",
+    "residentIds": [
+      "r190"
+    ],
+    "size": 1,
+    "language": "pl",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h076",
+    "buildingId": "b04",
+    "flat": "Flat 7D",
+    "residentIds": [
+      "r191",
+      "r192",
+      "r193"
+    ],
+    "size": 3,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h077",
+    "buildingId": "b05",
+    "flat": "Flat 7A",
+    "residentIds": [
+      "r194",
+      "r195",
+      "r196",
+      "r197"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h078",
+    "buildingId": "b06",
+    "flat": "Flat 7B",
+    "residentIds": [
+      "r198",
+      "r199",
+      "r200",
+      "r201",
+      "r202"
+    ],
+    "size": 5,
+    "language": "bn",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h079",
+    "buildingId": "b07",
+    "flat": "Flat 7D",
+    "residentIds": [
+      "r203",
+      "r204"
+    ],
+    "size": 2,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h080",
+    "buildingId": "b08",
+    "flat": "Flat 7C",
+    "residentIds": [
+      "r205",
+      "r206"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h081",
+    "buildingId": "b09",
+    "flat": "Flat 7D",
+    "residentIds": [
+      "r207"
+    ],
+    "size": 1,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h082",
+    "buildingId": "b10",
+    "flat": "Flat 7A",
+    "residentIds": [
+      "r208",
+      "r209",
+      "r210",
+      "r211",
+      "r212"
+    ],
+    "size": 5,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h083",
+    "buildingId": "b11",
+    "flat": "Flat 7D",
+    "residentIds": [
+      "r213",
+      "r214"
+    ],
+    "size": 2,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h084",
+    "buildingId": "b12",
+    "flat": "Flat 7B",
+    "residentIds": [
+      "r215",
+      "r216",
+      "r217",
+      "r218"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h085",
+    "buildingId": "b01",
+    "flat": "Flat 8A",
+    "residentIds": [
+      "r219"
+    ],
+    "size": 1,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h086",
+    "buildingId": "b02",
+    "flat": "Flat 8D",
+    "residentIds": [
+      "r220"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h087",
+    "buildingId": "b03",
+    "flat": "Flat 8A",
+    "residentIds": [
+      "r221",
+      "r222",
+      "r223",
+      "r224"
+    ],
+    "size": 4,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h088",
+    "buildingId": "b04",
+    "flat": "Flat 8A",
+    "residentIds": [
+      "r225",
+      "r226",
+      "r227"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h089",
+    "buildingId": "b05",
+    "flat": "Flat 8C",
+    "residentIds": [
+      "r228",
+      "r229",
+      "r230",
+      "r231"
+    ],
+    "size": 4,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h090",
+    "buildingId": "b06",
+    "flat": "Flat 8A",
+    "residentIds": [
+      "r232"
+    ],
+    "size": 1,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h091",
+    "buildingId": "b07",
+    "flat": "Flat 8D",
+    "residentIds": [
+      "r233",
+      "r234",
+      "r235",
+      "r236"
+    ],
+    "size": 4,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h092",
+    "buildingId": "b08",
+    "flat": "Flat 8C",
+    "residentIds": [
+      "r237",
+      "r238"
+    ],
+    "size": 2,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h093",
+    "buildingId": "b09",
+    "flat": "Flat 8B",
+    "residentIds": [
+      "r239",
+      "r240"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h094",
+    "buildingId": "b10",
+    "flat": "Flat 8D",
+    "residentIds": [
+      "r241",
+      "r242",
+      "r243",
+      "r244"
+    ],
+    "size": 4,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h095",
+    "buildingId": "b11",
+    "flat": "Flat 8B",
+    "residentIds": [
+      "r245",
+      "r246"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h096",
+    "buildingId": "b12",
+    "flat": "Flat 8A",
+    "residentIds": [
+      "r247",
+      "r248",
+      "r249"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h097",
+    "buildingId": "b01",
+    "flat": "Flat 9B",
+    "residentIds": [
+      "r250",
+      "r251"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h098",
+    "buildingId": "b02",
+    "flat": "Flat 9D",
+    "residentIds": [
+      "r252",
+      "r253",
+      "r254",
+      "r255",
+      "r256"
+    ],
+    "size": 5,
+    "language": "en",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h099",
+    "buildingId": "b03",
+    "flat": "Flat 9B",
+    "residentIds": [
+      "r257",
+      "r258",
+      "r259"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h100",
+    "buildingId": "b04",
+    "flat": "Flat 9C",
+    "residentIds": [
+      "r260",
+      "r261",
+      "r262",
+      "r263",
+      "r264"
+    ],
+    "size": 5,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h101",
+    "buildingId": "b05",
+    "flat": "Flat 9A",
+    "residentIds": [
+      "r265",
+      "r266"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h102",
+    "buildingId": "b06",
+    "flat": "Flat 9D",
+    "residentIds": [
+      "r267",
+      "r268",
+      "r269"
+    ],
+    "size": 3,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h103",
+    "buildingId": "b07",
+    "flat": "Flat 9D",
+    "residentIds": [
+      "r270",
+      "r271"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h104",
+    "buildingId": "b08",
+    "flat": "Flat 9D",
+    "residentIds": [
+      "r272",
+      "r273"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h105",
+    "buildingId": "b09",
+    "flat": "Flat 9C",
+    "residentIds": [
+      "r274",
+      "r275",
+      "r276",
+      "r277"
+    ],
+    "size": 4,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h106",
+    "buildingId": "b10",
+    "flat": "Flat 9A",
+    "residentIds": [
+      "r278",
+      "r279",
+      "r280"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h107",
+    "buildingId": "b11",
+    "flat": "Flat 9D",
+    "residentIds": [
+      "r281",
+      "r282"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h108",
+    "buildingId": "b12",
+    "flat": "Flat 9C",
+    "residentIds": [
+      "r283"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h109",
+    "buildingId": "b01",
+    "flat": "Flat 10D",
+    "residentIds": [
+      "r284",
+      "r285",
+      "r286"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h110",
+    "buildingId": "b02",
+    "flat": "Flat 10C",
+    "residentIds": [
+      "r287",
+      "r288",
+      "r289",
+      "r290",
+      "r291"
+    ],
+    "size": 5,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h111",
+    "buildingId": "b03",
+    "flat": "Flat 10A",
+    "residentIds": [
+      "r292",
+      "r293",
+      "r294",
+      "r295"
+    ],
+    "size": 4,
+    "language": "en",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h112",
+    "buildingId": "b04",
+    "flat": "Flat 10B",
+    "residentIds": [
+      "r296"
+    ],
+    "size": 1,
+    "language": "so",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h113",
+    "buildingId": "b05",
+    "flat": "Flat 10D",
+    "residentIds": [
+      "r297",
+      "r298",
+      "r299"
+    ],
+    "size": 3,
+    "language": "pl",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h114",
+    "buildingId": "b06",
+    "flat": "Flat 10B",
+    "residentIds": [
+      "r300",
+      "r301"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h115",
+    "buildingId": "b07",
+    "flat": "Flat 10B",
+    "residentIds": [
+      "r302",
+      "r303"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h116",
+    "buildingId": "b08",
+    "flat": "Flat 10C",
+    "residentIds": [
+      "r304"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h117",
+    "buildingId": "b09",
+    "flat": "Flat 10D",
+    "residentIds": [
+      "r305",
+      "r306",
+      "r307",
+      "r308"
+    ],
+    "size": 4,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h118",
+    "buildingId": "b10",
+    "flat": "Flat 10A",
+    "residentIds": [
+      "r309",
+      "r310",
+      "r311"
+    ],
+    "size": 3,
+    "language": "en",
+    "accessibility": "limited_mobility",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h119",
+    "buildingId": "b11",
+    "flat": "Flat 10D",
+    "residentIds": [
+      "r312",
+      "r313",
+      "r314"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h120",
+    "buildingId": "b12",
+    "flat": "Flat 10B",
+    "residentIds": [
+      "r315"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 1,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h121",
+    "buildingId": "b01",
+    "flat": "Flat 11C",
+    "residentIds": [
+      "r316",
+      "r317",
+      "r318"
+    ],
+    "size": 3,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h122",
+    "buildingId": "b02",
+    "flat": "Flat 11C",
+    "residentIds": [
+      "r319"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h123",
+    "buildingId": "b03",
+    "flat": "Flat 11C",
+    "residentIds": [
+      "r320",
+      "r321"
+    ],
+    "size": 2,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h124",
+    "buildingId": "b04",
+    "flat": "Flat 11D",
+    "residentIds": [
+      "r322"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h125",
+    "buildingId": "b05",
+    "flat": "Flat 11D",
+    "residentIds": [
+      "r323"
+    ],
+    "size": 1,
+    "language": "en",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h126",
+    "buildingId": "b06",
+    "flat": "Flat 11B",
+    "residentIds": [
+      "r324",
+      "r325"
+    ],
+    "size": 2,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h127",
+    "buildingId": "b07",
+    "flat": "Flat 11D",
+    "residentIds": [
+      "r326",
+      "r327"
+    ],
+    "size": 2,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h128",
+    "buildingId": "b08",
+    "flat": "Flat 11B",
+    "residentIds": [
+      "r328",
+      "r329"
+    ],
+    "size": 2,
+    "language": "es",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h129",
+    "buildingId": "b09",
+    "flat": "Flat 11D",
+    "residentIds": [
+      "r330",
+      "r331",
+      "r332"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h130",
+    "buildingId": "b10",
+    "flat": "Flat 11B",
+    "residentIds": [
+      "r333",
+      "r334"
+    ],
+    "size": 2,
+    "language": "en",
+    "accessibility": "wheelchair",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h131",
+    "buildingId": "b11",
+    "flat": "Flat 11B",
+    "residentIds": [
+      "r335",
+      "r336"
+    ],
+    "size": 2,
+    "language": "tr",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  },
+  {
+    "id": "h132",
+    "buildingId": "b12",
+    "flat": "Flat 11A",
+    "residentIds": [
+      "r337",
+      "r338",
+      "r339"
+    ],
+    "size": 3,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": true,
+    "displaced": false
+  },
+  {
+    "id": "h133",
+    "buildingId": "b01",
+    "flat": "Flat 12D",
+    "residentIds": [
+      "r340"
+    ],
+    "size": 1,
+    "language": "bn",
+    "accessibility": "none",
+    "pets": 0,
+    "hasTransport": false,
+    "displaced": false
+  }
+]

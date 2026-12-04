@@ -1,0 +1,137 @@
+[
+  {
+    "type": "client",
+    "name": "record_status",
+    "description": "Save whether the resident is safe, injured, trapped or unreachable. Call it as soon as you know their state, and again if it changes.",
+    "expects_response": false,
+    "execution_mode": "immediate",
+    "pre_tool_speech": "off",
+    "response_timeout_secs": 10,
+    "parameters": {
+      "type": "object",
+      "required": ["state"],
+      "properties": {
+        "residentId": { "type": "string", "description": "The resident id. Use {{resident_id}}." },
+        "state": { "type": "string", "enum": ["safe", "injured", "trapped", "unreachable"], "description": "The resident's state right now." },
+        "withPeople": { "type": "array", "description": "Names of people with them.", "items": { "type": "string", "description": "A person's name." } },
+        "trappedCount": { "type": "number", "description": "How many people are trapped with or near them. 0 if none." },
+        "note": { "type": "string", "description": "Anything else rescuers must know, in English (injuries, gas, blocked stairs)." }
+      }
+    }
+  },
+  {
+    "type": "client",
+    "name": "record_needs",
+    "description": "Save what the resident or household needs right now. One item per need. Call it after asking about needs.",
+    "expects_response": false,
+    "execution_mode": "immediate",
+    "pre_tool_speech": "off",
+    "response_timeout_secs": 10,
+    "parameters": {
+      "type": "object",
+      "required": ["needs"],
+      "properties": {
+        "residentId": { "type": "string", "description": "The resident id. Use {{resident_id}}." },
+        "needs": {
+          "type": "array",
+          "description": "The list of needs.",
+          "items": {
+            "type": "object",
+            "description": "One need.",
+            "required": ["kind", "detail", "urgency"],
+            "properties": {
+              "kind": { "type": "string", "enum": ["water", "food", "medicine", "shelter", "mobility", "transport", "other"], "description": "Type of need." },
+              "detail": { "type": "string", "description": "Short English phrase, e.g. 'insulin' or 'wheelchair user, 3rd floor'." },
+              "urgency": { "type": "number", "description": "3 = within the hour or life-threatening, 2 = today, 1 = can wait." }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "client",
+    "name": "record_ack",
+    "description": "Acknowledgement calls only. Save whether the household understood where they are going and can get there. Call it once, after they answer.",
+    "expects_response": false,
+    "execution_mode": "immediate",
+    "pre_tool_speech": "off",
+    "response_timeout_secs": 10,
+    "parameters": {
+      "type": "object",
+      "required": ["understood", "canGetThere"],
+      "properties": {
+        "placementId": { "type": "string", "description": "The placement id. Use {{placement_id}}." },
+        "understood": { "type": "boolean", "description": "True only if they named the right destination in their own words." },
+        "canGetThere": { "type": "boolean", "description": "True only if they clearly said they can get there." },
+        "note": { "type": "string", "description": "Short English note: what they said, or what is stopping them." }
+      }
+    }
+  },
+  {
+    "type": "client",
+    "name": "record_family_message",
+    "description": "Roll calls only. Save the message the resident wants a family member or friend to hear. Call it once, after they give it.",
+    "expects_response": false,
+    "execution_mode": "immediate",
+    "pre_tool_speech": "off",
+    "response_timeout_secs": 10,
+    "parameters": {
+      "type": "object",
+      "required": [
+        "contactName",
+        "relationship",
+        "message"
+      ],
+      "properties": {
+        "contactName": {
+          "type": "string",
+          "description": "Name of the person to tell."
+        },
+        "relationship": {
+          "type": "string",
+          "description": "How they are related, in English, e.g. 'daughter'. Empty if not said."
+        },
+        "message": {
+          "type": "string",
+          "description": "What the resident wants them to hear, in the resident's own words and language."
+        }
+      }
+    }
+  },
+  {
+    "type": "client",
+    "name": "find_person",
+    "description": "Relative calls only. Pass a search for a missing person to a coordinator. Returns only whether a possible match was found.",
+    "expects_response": true,
+    "response_timeout_secs": 10,
+    "parameters": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The missing person's full name, in Latin letters."
+        },
+        "building": {
+          "type": "string",
+          "description": "Building or street where they live."
+        },
+        "age": {
+          "type": "number",
+          "description": "Their age, if known."
+        },
+        "relationship": {
+          "type": "string",
+          "description": "The caller's relationship to them, in English."
+        },
+        "relativeName": {
+          "type": "string",
+          "description": "The caller's own name."
+        }
+      }
+    }
+  }
+]

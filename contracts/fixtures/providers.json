@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "name": "Curtain Road Hotel",
+    "kind": "hotel",
+    "lat": 51.5246,
+    "lng": -0.0797
+  },
+  {
+    "id": "p2",
+    "name": "St Leonard's Community Hall",
+    "kind": "shelter",
+    "lat": 51.5279,
+    "lng": -0.0772
+  },
+  {
+    "id": "p3",
+    "name": "Hoxton Temporary Housing",
+    "kind": "temp_housing",
+    "lat": 51.5296,
+    "lng": -0.0808
+  }
+]

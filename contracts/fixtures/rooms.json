@@ -1,0 +1,134 @@
+[
+  {
+    "id": "p1-r1",
+    "providerId": "p1",
+    "capacity": 2,
+    "accessible": true,
+    "petsOk": false,
+    "checkin": "Front desk, ask for Aftershock",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p1-r2",
+    "providerId": "p1",
+    "capacity": 2,
+    "accessible": false,
+    "petsOk": false,
+    "checkin": "Front desk, ask for Aftershock",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p1-r3",
+    "providerId": "p1",
+    "capacity": 3,
+    "accessible": false,
+    "petsOk": true,
+    "checkin": "Front desk, ask for Aftershock",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p1-r4",
+    "providerId": "p1",
+    "capacity": 4,
+    "accessible": true,
+    "petsOk": false,
+    "checkin": "Front desk, ask for Aftershock",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p2-r1",
+    "providerId": "p2",
+    "capacity": 6,
+    "accessible": true,
+    "petsOk": true,
+    "checkin": "Main hall entrance, Shoreditch High St",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p2-r2",
+    "providerId": "p2",
+    "capacity": 4,
+    "accessible": false,
+    "petsOk": true,
+    "checkin": "Main hall entrance, Shoreditch High St",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p2-r3",
+    "providerId": "p2",
+    "capacity": 3,
+    "accessible": true,
+    "petsOk": false,
+    "checkin": "Main hall entrance, Shoreditch High St",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p3-r1",
+    "providerId": "p3",
+    "capacity": 5,
+    "accessible": false,
+    "petsOk": false,
+    "checkin": "Reception, show your text message",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p3-r2",
+    "providerId": "p3",
+    "capacity": 2,
+    "accessible": true,
+    "petsOk": true,
+    "checkin": "Reception, show your text message",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p3-r3",
+    "providerId": "p3",
+    "capacity": 3,
+    "accessible": false,
+    "petsOk": false,
+    "checkin": "Reception, show your text message",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p3-r4",
+    "providerId": "p3",
+    "capacity": 4,
+    "accessible": true,
+    "petsOk": true,
+    "checkin": "Reception, show your text message",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  },
+  {
+    "id": "p3-r5",
+    "providerId": "p3",
+    "capacity": 2,
+    "accessible": false,
+    "petsOk": false,
+    "checkin": "Reception, show your text message",
+    "status": "free",
+    "heldBy": null,
+    "holdExpiresAt": null
+  }
+]
