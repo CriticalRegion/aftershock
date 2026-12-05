@@ -1,4 +1,4 @@
-Required Notice: Copyright 2026 Sanjiv Karthikeyan, Naman and Abhiram Thota (the Aftershock authors)
+Required Notice: Copyright 2026 Sanjiv Karthikeyan, Abhiram Thota, Naman Tiwari (the Aftershock authors)
 
 # PolyForm Noncommercial License 1.0.0
 

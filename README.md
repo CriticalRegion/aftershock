@@ -24,20 +24,27 @@ npm run dev
 
 Open http://localhost:5173. The demo runs on made-up data in `contracts/fixtures`. Map tiles need an internet connection. Voice calls, reunion and video need the live setup below.
 
-## Run it live
+## Run it live with your own accounts
 
-Running live needs your own Supabase, ElevenLabs and VEED accounts, which may cost money. **Read [SECURITY.md](SECURITY.md) first.**
+Nothing is connected to anyone else's services. You bring your own keys, and your accounts pay for any usage.
 
-1. Create a Supabase project, then:
-   ```bash
-   npx supabase link --project-ref <ref>
-   npx supabase db push
-   psql "<connection string>" -f supabase/seed.sql
-   ```
-2. Set the server secrets with `npx supabase secrets set` (names are in `.env.example`).
-3. Deploy the functions: `npx supabase functions deploy --no-verify-jwt`
-4. Create the voice agent: see [agent/README.md](agent/README.md).
-5. Copy `.env.example` to `.env.local`, fill it in and run `npm run dev`.
+**You need**
+
+| Account | What to have ready |
+|---|---|
+| [Supabase](https://supabase.com) | A **new, empty** project: its project ref, database password and publishable (anon) key |
+| [ElevenLabs](https://elevenlabs.io) | An API key |
+| [VEED](https://veed.io) (optional) | An API key and a URL of the warden's photo, for video briefings. Without them briefings are audio only |
+
+**Read [SECURITY.md](SECURITY.md), then run:**
+
+```bash
+npm install
+npm run setup
+npm run dev
+```
+
+`npm run setup` asks for your keys, signs you in to Supabase, creates the database with demo data, stores the server secrets, deploys the functions, creates the voice agent, generates the sound effects and writes `.env.local`. Your secret keys are sent only to Supabase and ElevenLabs and are not written to the repo. To preview the steps without changing anything, run `npm run setup -- --dry-run`.
 
 ## Layout
 
@@ -59,4 +66,4 @@ Source-available under [PolyForm Noncommercial 1.0.0](LICENSE.md). Free to use, 
 
 ## Authors
 
-Sanjiv Karthikeyan, Naman and Abhiram Thota.
+Sanjiv Karthikeyan, Abhiram Thota and Naman Tiwari.

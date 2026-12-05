@@ -17,6 +17,9 @@ Clone a voice only with that person's informed, written consent for how it will 
 - Deploy: `npx supabase functions deploy record_family_message find_person confirm_reunion --no-verify-jwt` after the `20261128145500_reunion.sql` migration.
 
 ## Setup
+
+`npm run setup` (see the main README) does all of this for you. The steps below are for doing it by hand or changing the agent.
+
 1. `ELEVENLABS_API_KEY=<your key> node agent/setup.mjs --warden "<teammate's first name>"`
    - Warden voice (consented teammate, 30 s+ clean speech): add `--voice-sample warden.m4a`.
    - Change the prompt later without a new agent: `node agent/setup.mjs --update <agent_id>`.
