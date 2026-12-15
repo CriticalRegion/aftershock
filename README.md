@@ -1,71 +1,113 @@
+<div align="center">
+
 # Aftershock
 
-After an earthquake, voice agents account for every resident and help get each displaced family to a safe bed, in their own language, in a voice they trust.
+**After an earthquake, voice agents check that every resident is safe<br>and help get each displaced family to a bed, in their own language.**
 
-Winner of the voice and video agents track at Build Circuit 2026, London.
+[![CI](https://github.com/CriticalRegion/aftershock/actions/workflows/ci.yml/badge.svg)](https://github.com/CriticalRegion/aftershock/actions/workflows/ci.yml)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-0F766E)](LICENSE.md)
+[![Node 22.18+](https://img.shields.io/badge/node-22.18%2B-0F766E)](#quick-start)
+[![25 languages](https://img.shields.io/badge/languages-25-0F766E)](#for-residents)
 
-> **Prototype, not for real emergencies.** There is no sign-in, no telephony and no verified live data. Do not rely on it for anyone's safety, and do not put real people's data in it.
+🏆 Winner, voice and video agents track, Build Circuit 2026, London
 
-![The coordinator dashboard during a simulated M6.8 earthquake: residents coloured by status, with a trapped report waiting for a rescue team](docs/dashboard.png)
+[Quick start](#quick-start) · [How it works](#how-it-works) · [Run it live](#run-it-live) · [Contributing](.github/CONTRIBUTING.md)
 
-## What it does
+<img src="docs/images/map.png" alt="Map of an estate after a simulated M6.8 earthquake, with damaged buildings in red and residents coloured by status" width="900">
 
-- **Roll call:** a browser voice agent asks residents whether they are safe, who is with them and what they need, and fills a live register and map.
-- **Placement:** an allocation engine proposes rooms that meet each household's needs; a coordinator approves, and it re-plans when a room is withdrawn.
-- **Briefings:** approved households get instructions as text, audio and a lip-synced video.
-- **Reunion:** a relative can search for someone; a coordinator confirms before anything is shared.
+</div>
 
-## Try it offline
+> [!WARNING]
+> **This is a prototype, not for real emergencies.** There is no sign-in, no telephony and no verified live data. Do not rely on it for anyone's safety, and do not put real people's data in it.
+
+## Quick start
 
 No accounts or keys needed. You need Node.js 22.18 or newer.
 
 ```bash
+git clone https://github.com/CriticalRegion/aftershock.git
+cd aftershock
 npm ci
 npm run dev
 ```
 
-Open http://localhost:5173. The demo runs on made-up data in `contracts/fixtures`. Map tiles need an internet connection. Voice calls, reunion and video need the live setup below.
+Open http://localhost:5173 and press **Quake: M6.8**.
 
-## Run it live with your own accounts
+## How it works
 
-Nothing is connected to anyone else's services. You bring your own keys, and your accounts pay for any usage.
+```mermaid
+flowchart LR
+    A["🌍 Earthquake"] --> B["📞 Roll call<br>Is everyone safe?"]
+    B --> C["🗺️ Live register<br>Who is safe, hurt, trapped"]
+    C --> D["🛏️ Placement<br>Rooms that fit each family"]
+    D --> E{"👤 Coordinator<br>approves"}
+    E --> F["🎬 Briefing<br>Where to go, in their language"]
+    C --> G["🤝 Reunion<br>Relatives find each other"]
+```
 
-**You need**
+### For coordinators
 
-| Account | What to have ready |
-|---|---|
-| [Supabase](https://supabase.com) | A **new, empty** project: its project ref, database password and publishable (anon) key |
-| [ElevenLabs](https://elevenlabs.io) | An API key |
-| [VEED](https://veed.io) (optional) | An API key and a URL of the warden's photo, for video briefings. Without them briefings are audio only |
+One screen shows who is unaccounted for, who is trapped and which families need a room. Nothing is dispatched or shared until a person approves it.
 
-**Read [SECURITY.md](SECURITY.md), then run:**
+<img src="docs/images/dashboard.png" alt="Coordinator dashboard showing 340 residents by status, a live call panel and the queue of things needing a decision">
+
+### For residents
+
+A check-in page that works on any phone, in 25 languages, for people who can't take the call.
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/images/resident-en.png" alt="Resident check-in page in English"></td>
+    <td width="33%"><img src="docs/images/resident-bn.png" alt="Resident check-in page in Bengali"></td>
+    <td width="33%"><img src="docs/images/resident-ar.png" alt="Resident check-in page in Arabic"></td>
+  </tr>
+  <tr>
+    <td align="center">English</td>
+    <td align="center">বাংলা</td>
+    <td align="center">العربية</td>
+  </tr>
+</table>
+
+## Run it live
+
+The offline demo covers the roll call and placements. Voice calls, reunion and video need your own accounts, and your accounts pay for any usage.
+
+| Service | What you need | Used for |
+|---|---|---|
+| [Supabase](https://supabase.com) | A **new, empty** project: project ref, database password, publishable key | Database and server functions |
+| [ElevenLabs](https://elevenlabs.io) | An API key | Voice agents and audio |
+| [VEED](https://veed.io) *(optional)* | An API key and a photo URL of the warden | Lip-synced video briefings |
+
+Read [SECURITY.md](SECURITY.md) first, then:
 
 ```bash
 npm ci
-npm run setup
+npm run setup                # asks for your keys and sets everything up
 npm run dev
 ```
 
-`npm run setup` asks for your keys, signs you in to Supabase, creates the database with demo data, stores the server secrets, deploys the functions, creates the voice agent, generates the sound effects and writes `.env.local`. Your secret keys are sent only to Supabase and ElevenLabs and are not written to the repo. To preview the steps without changing anything, run `npm run setup -- --dry-run`.
+To preview what setup will do without changing anything, run `npm run setup -- --dry-run`. Secret keys are sent only to Supabase and ElevenLabs and are never written to the repo.
 
-## Layout
+## Built with
+
+React · TypeScript · Vite · Tailwind · Leaflet · Supabase · ElevenLabs · VEED
 
 | Path | Contents |
 |---|---|
-| `src/` | React app (Vite, Tailwind, shadcn/ui, Leaflet) |
-| `supabase/` | Database migrations, seed data and Edge Functions |
-| `agent/` | ElevenLabs agent prompt, tools and setup script |
+| `src/` | Web app: coordinator console and resident pages |
+| `supabase/` | Migrations, seed data and Edge Functions |
+| `agent/` | Voice agent prompt, tools and setup script |
 | `contracts/` | Shared types and demo data |
 | `tests/` | Allocation and name-matching tests |
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/ROADMAP.md](docs/ROADMAP.md).
+Help is very welcome. Start with the [roadmap](docs/ROADMAP.md) and the [contributing guide](.github/CONTRIBUTING.md).
+
+## Team
+
+Built by **Sanjiv Karthikeyan**, **Abhiram Thota** and **Naman Tiwari**.
 
 ## License
 
-Source-available under [PolyForm Noncommercial 1.0.0](LICENSE.md). Free to use, change and share for noncommercial purposes, including by governments, charities, schools, and public safety and health organisations. Commercial use, including selling it, needs separate permission from the authors. Third-party material is listed in [NOTICE.md](NOTICE.md).
-
-## Authors
-
-Sanjiv Karthikeyan, Abhiram Thota and Naman Tiwari.
+Source-available under [PolyForm Noncommercial 1.0.0](LICENSE.md): free for noncommercial use, including by governments, charities, schools and public safety organisations. Commercial use needs permission from the authors. Third-party material is listed in [NOTICE.md](NOTICE.md).
