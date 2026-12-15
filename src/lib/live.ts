@@ -12,12 +12,23 @@ const EMPTY: Tables = { statuses: [], placements: [], rooms: [], briefings: [], 
 
 // Calls an Edge Function; throws with the function's own error text.
 export async function fn<T = unknown>(name: string, body: unknown): Promise<T> {
-  const r = await fetch(`${SUPABASE_URL}/functions/v1/${name}`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
-  })
-  const j = await r.json().catch(() => ({}))
-  if (!r.ok) throw new Error((j as { error?: string }).error ?? `${name} failed (${r.status})`)
-  return j as T
+  try {
+    const r = await fetch(`${SUPABASE_URL}/functions/v1/${name}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+    })
+    const j = await r.json().catch(() => ({}))
+    if (!r.ok) throw new Error((j as { error?: string }).error ?? `${name} failed (${r.status})`)
+    return j as T
+  } catch (e) {
+    // Shown by the console (App.tsx), so a failed button press never looks like nothing happened.
+    const msg = e instanceof Error ? e.message : String(e)
+    window.dispatchEvent(new CustomEvent('aftershock:error', {
+      detail: msg.startsWith('Disabled.')
+        ? 'The server functions are switched off. Read SECURITY.md, then run npm run setup again and type "yes" when it asks to switch them on.'
+        : `Could not reach the server (${name}): ${msg}`,
+    }))
+    throw e
+  }
 }
 
 // Loads the live tables and refetches (debounced) on any change, via Supabase realtime.

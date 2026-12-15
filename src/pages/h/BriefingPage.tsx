@@ -10,7 +10,7 @@ import householdsJson from '@contracts/fixtures/households.json'
 import residents from '@contracts/fixtures/residents.json'
 import { LANG_NAME } from '@/lib/agent/languages'
 import { scriptToVtt } from '@/lib/vtt'
-import { NATIVE_NAME } from '@/pages/r/copy'
+import { COPY, NATIVE_NAME } from '@/pages/r/copy'
 import { HCOPY } from './copy'
 
 const KEY = 'aftershock:plan'
@@ -75,6 +75,16 @@ export function BriefingPage({ householdId }: { householdId: string }) {
     localStorage.setItem(KEY, JSON.stringify(p))
   }
   const changed = live && first && first !== live.roomId
+
+  if (!hhLang) return (
+    <main lang={lang} dir={RTL.includes(lang) ? 'rtl' : 'ltr'} className="client min-h-screen text-ink grid place-items-center p-6">
+      <div role="alert" className="max-w-md text-body">
+        <p className="font-semibold">{COPY[lang].unknownLink}</p>
+        <p className="mt-3">{COPY[lang].emergency}</p>
+        <a href="tel:999" dir="ltr" className="btn btn-primary mt-6 w-full">999</a>
+      </div>
+    </main>
+  )
 
   return (
     <main lang={lang} dir={RTL.includes(lang) ? 'rtl' : 'ltr'} className="client min-h-screen text-ink wrap-break-word">

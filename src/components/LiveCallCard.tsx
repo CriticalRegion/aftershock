@@ -34,6 +34,7 @@ export function LiveCallCard() {
   const need = call.events.filter(e => e.tool === 'record_needs' && e.ok).at(-1)
   const start = async () => {
     setErr(null)
+    if (!call.configured) { setErr('Voice calls are not set up yet. To switch them on, run npm run setup (see the README).'); return }
     // Ask for the microphone first so a refusal shows a clear message instead of a stuck "Connecting".
     try { await startWithMic(() => call.start({ ...judge, language: lang })) }
     catch (e) { setErr(e instanceof Error && e.message === 'insecure' ? 'The microphone needs a secure (https) link.' : e instanceof DOMException ? 'The call did not connect. Check the microphone, then Start live call again.' : e instanceof Error ? e.message : String(e)) }

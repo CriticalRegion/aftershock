@@ -12,11 +12,24 @@ export const residents = residentsJson as Resident[]
 const sim = simJson as SimEvent[]
 const SPEED = 2 // FAKE: replayed sim calls play 2x so the roll call fits the demo
 
+// Offline only: enough to rebuild the roll call after a refresh. The sim replay is deterministic.
+const KEY = 'aftershock:rollcall'
+type Saved = { start: number; acts: Record<string, Partial<QueueItem>>; live: { at: number; status: SimEvent['status'] }[] }
+const loadSaved = (): Saved | null => {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY) ?? 'null') as Saved | null
+    return v && typeof v.start === 'number' && v.acts && Array.isArray(v.live) ? v : null
+  } catch { return null }
+}
+const store = (v: Saved) => { try { localStorage.setItem(KEY, JSON.stringify(v)) } catch { /* storage unavailable */ } }
+export const clearRollCall = () => { try { localStorage.removeItem(KEY) } catch { /* storage unavailable */ } }
+
 export type Shown = StatusState
 export interface FeedRow { id: string; at: string; residentId: string; state: StatusState; source: 'Simulated' | 'Live' }
 export interface QueueItem { id: string; residentId: string; people: number; at: string; sent: boolean; dismissed: boolean }
 
-const clock = () => new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })
+const hhmm = (ms: number) => new Date(ms).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })
+const clock = () => hhmm(Date.now())
 
 // Local-first roll call: FAKE: statuses come from the sim fixture, not Supabase realtime.
 // shortcut: single-user in-memory state, swap the setStatus calls for a supabase realtime
@@ -28,26 +41,57 @@ function useLocalRollCall() {
   const [queue, setQueue] = useState<QueueItem[]>([])
   const timers = useRef<number[]>([])
 
-  const apply = useCallback((e: SimEvent['status'], source: FeedRow['source']) => {
-    const at = clock()
+  const apply = useCallback((e: SimEvent['status'], source: FeedRow['source'], when = Date.now()) => {
+    const at = hhmm(when)
+    const acts = loadSaved()?.acts ?? {}
     setStatus(s => ({ ...s, [e.residentId]: e.state }))
-    setFeed(f => [{ id: `${e.residentId}-${f.length}`, at, residentId: e.residentId, state: e.state, source }, ...f].slice(0, 6))
+    setFeed(f => [{ id: `${e.residentId}-${when}-${f.length}`, at, residentId: e.residentId, state: e.state, source }, ...f].slice(0, 6))
     if (e.state === 'trapped') {
+      const id = `q-${e.residentId}`
       setQueue(q => q.some(x => x.residentId === e.residentId) ? q
-        : [...q, { id: `q-${e.residentId}`, residentId: e.residentId, people: Math.max(1, e.trappedCount), at, sent: false, dismissed: false }])
+        : [...q, { id, residentId: e.residentId, people: Math.max(1, e.trappedCount), at, sent: false, dismissed: false, ...acts[id] }])
     }
   }, [])
 
-  const quake = useCallback(() => {
-    setQuakeAt(clock())
-    sim.forEach(ev => timers.current.push(window.setTimeout(() => apply(ev.status, 'Simulated'), (ev.t * 1000) / SPEED)))
+  // Applies what has already happened since `saved.start` and schedules the rest.
+  const replay = useCallback((saved: Saved) => {
+    timers.current.forEach(clearTimeout)
+    timers.current = []
+    setQuakeAt(hhmm(saved.start))
+    setStatus({}); setFeed([]); setQueue([])
+    const now = Date.now()
+    const all = [
+      ...sim.map(ev => ({ at: saved.start + (ev.t * 1000) / SPEED, status: ev.status, source: 'Simulated' as const })),
+      ...saved.live.map(ev => ({ ...ev, source: 'Live' as const })),
+    ].sort((x, y) => x.at - y.at)
+    all.forEach(ev => {
+      if (ev.at <= now) apply(ev.status, ev.source, ev.at)
+      else timers.current.push(window.setTimeout(() => apply(ev.status, ev.source), ev.at - now))
+    })
   }, [apply])
+
+  useEffect(() => {
+    const saved = loadSaved()
+    if (saved) replay(saved)
+    return () => timers.current.forEach(clearTimeout)
+  }, [replay])
+
+  const quake = useCallback(() => {
+    const saved: Saved = { start: Date.now(), acts: {}, live: [] }
+    store(saved)
+    replay(saved)
+  }, [replay])
 
   // Other code (the live agent call, t2b) reports a real status through this event.
   useEffect(() => {
-    const h = (ev: Event) => apply((ev as CustomEvent<SimEvent['status']>).detail, 'Live')
+    const h = (ev: Event) => {
+      const detail = (ev as CustomEvent<SimEvent['status']>).detail
+      const saved = loadSaved()
+      if (saved) store({ ...saved, live: [...saved.live, { at: Date.now(), status: detail }] })
+      apply(detail, 'Live')
+    }
     window.addEventListener('aftershock:status', h)
-    return () => { window.removeEventListener('aftershock:status', h); timers.current.forEach(clearTimeout) }
+    return () => window.removeEventListener('aftershock:status', h)
   }, [apply])
 
   const counts = useMemo(() => {
@@ -57,7 +101,11 @@ function useLocalRollCall() {
   }, [status])
 
   const damaged = quakeAt ? new Set(scenario.damagedBuildingIds) : new Set<string>()
-  const act = (id: string, patch: Partial<QueueItem>) => setQueue(q => q.map(x => x.id === id ? { ...x, ...patch } : x))
+  const act = (id: string, patch: Partial<QueueItem>) => {
+    const saved = loadSaved()
+    if (saved) store({ ...saved, acts: { ...saved.acts, [id]: { ...saved.acts[id], ...patch } } })
+    setQueue(q => q.map(x => x.id === id ? { ...x, ...patch } : x))
+  }
   return { quakeAt, status, feed, queue, counts, damaged, quake, act }
 }
 
@@ -87,7 +135,12 @@ function useLiveRollCall() {
 
   const quake = useCallback(async () => {
     setQuakeAt(clock())
-    await fn('quake', { damagedBuildingIds: scenario.damagedBuildingIds, displacedHouseholdIds: scenario.displacedHouseholdIds })
+    try {
+      await fn('quake', { damagedBuildingIds: scenario.damagedBuildingIds, displacedHouseholdIds: scenario.displacedHouseholdIds })
+    } catch {
+      setQuakeAt(null) // fn() has already shown the reason; give the button back
+      return
+    }
     sim.forEach(ev => timers.current.push(window.setTimeout(() => {
       supabase!.from('statuses').insert({ resident_id: ev.status.residentId, state: ev.status.state, with_people: ev.status.withPeople, trapped_count: ev.status.trappedCount, note: ev.status.note, source: 'sim' }).then()
     }, (ev.t * 1000) / SPEED)))

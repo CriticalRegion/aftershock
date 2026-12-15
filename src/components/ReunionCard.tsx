@@ -28,7 +28,12 @@ export function ReunionCard() {
   const [searching, setSearching] = useState(false)
   const [found, setFound] = useState<string | null>(null)
   const [told, setTold] = useState<Record<string, ConfirmReunionResult>>({})
-  if (!supabase) return null // needs the live backend: the reunion tables live in Supabase
+  if (!supabase) return (
+    <section className="p-6">
+      <h2 className="text-rail font-semibold">Reunion</h2>
+      <p className="text-row text-ink-muted mt-3">A relative searches for someone by voice, and you confirm the match here before anything is shared. This needs the live setup: run <code>npm run setup</code> (see the README).</p>
+    </section>
+  )
 
   const decide = async (row: ReunionRow, decision: 'confirm' | 'decline') => {
     setBusy(row.id); setErr(null)

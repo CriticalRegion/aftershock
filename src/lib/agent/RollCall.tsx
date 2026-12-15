@@ -128,7 +128,7 @@ export function useRollCall() {
 
   // One session setup for every call mode. resident is null on a relative call; placementId is set only on an ack call.
   const begin = useCallback((resident: Resident | null, language: Lang, opening: string, placementId: string | null, vars: Record<string, string>) => {
-    if (!AGENT_ID) throw new Error('Set VITE_ELEVENLABS_AGENT_ID in .env.local (run agent/setup.mjs)')
+    if (!AGENT_ID) throw new Error('Voice calls are not set up yet. To switch them on, run npm run setup (see the README).')
     shared.setResident(resident)
     shared.reset()
     const thisCall = shared.callId.current
