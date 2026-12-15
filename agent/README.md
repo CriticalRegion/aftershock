@@ -4,7 +4,7 @@ Files
 - `prompt.md`: system prompt (warden persona, questions, guardrails). Uses dynamic variables `{{resident_id}} {{resident_name}} {{flat}} {{building_name}} {{warden_name}}`.
 - `tools.json`: the client tools `record_status`, `record_needs`, `record_ack` and `record_family_message` (non-blocking: the browser answers "Saved." at once and saves in the background, so the agent never pauses), plus the blocking `find_person`.
 - `setup.mjs`: creates the tools and the agent through the ElevenLabs API, turns on the overrides the browser needs (language, first message, voice), and can clone the warden's voice.
-- Browser: `src/lib/agent/RollCall.tsx` (`RollCallProvider`, `useRollCall`), `languages.ts` (opening line per language), `AgentDevPanel.tsx` (spike/test panel).
+- Browser: `src/lib/agent/RollCall.tsx` (`RollCallProvider`, `useRollCall`), `languages.ts` (opening line per language), `AgentDevPanel.tsx` (test panel).
 - Backend: `supabase/functions/record_status`, `supabase/functions/record_needs` (insert rows; record_needs also sets `households.pets` when a pet is mentioned and `has_transport=false` on a transport need, so the live call changes the placement).
 
 ## Voice consent

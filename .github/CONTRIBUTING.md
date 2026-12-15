@@ -7,6 +7,6 @@
 
 `contracts/types.ts` is shared by the UI, agent tools and server functions: change it carefully. If you change the demo data, run `node scripts/gen-fixtures.mjs`, and check the diff, because it rewrites `supabase/seed.sql` and the fixtures.
 
-By contributing you agree that your contribution is licensed under [PolyForm Noncommercial 1.0.0](LICENSE.md), and that you have the right to submit it.
+By contributing you agree that your contribution is licensed under [PolyForm Noncommercial 1.0.0](../LICENSE.md), and that you have the right to submit it.
 
 Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).

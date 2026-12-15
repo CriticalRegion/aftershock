@@ -33,7 +33,7 @@ const clock = () => hhmm(Date.now())
 
 // Local-first roll call: FAKE: statuses come from the sim fixture, not Supabase realtime.
 // shortcut: single-user in-memory state, swap the setStatus calls for a supabase realtime
-// subscription on `statuses` once the agent spike writes real rows.
+// subscription on `statuses` when this needs to be multi-user.
 function useLocalRollCall() {
   const [quakeAt, setQuakeAt] = useState<string | null>(null)
   const [status, setStatus] = useState<Record<string, Shown>>({})
@@ -82,7 +82,7 @@ function useLocalRollCall() {
     replay(saved)
   }, [replay])
 
-  // Other code (the live agent call, t2b) reports a real status through this event.
+  // Other code (the live agent call) reports a real status through this event.
   useEffect(() => {
     const h = (ev: Event) => {
       const detail = (ev as CustomEvent<SimEvent['status']>).detail
