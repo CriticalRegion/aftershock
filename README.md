@@ -6,6 +6,8 @@ Winner of the voice and video agents track at Build Circuit 2026, London.
 
 > **Prototype, not for real emergencies.** There is no sign-in, no telephony and no verified live data. Do not rely on it for anyone's safety, and do not put real people's data in it.
 
+![The coordinator dashboard during a simulated M6.8 earthquake: residents coloured by status, with a trapped report waiting for a rescue team](docs/dashboard.png)
+
 ## What it does
 
 - **Roll call:** a browser voice agent asks residents whether they are safe, who is with them and what they need, and fills a live register and map.
@@ -18,7 +20,7 @@ Winner of the voice and video agents track at Build Circuit 2026, London.
 No accounts or keys needed. You need Node.js 22.18 or newer.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -39,7 +41,7 @@ Nothing is connected to anyone else's services. You bring your own keys, and you
 **Read [SECURITY.md](SECURITY.md), then run:**
 
 ```bash
-npm install
+npm ci
 npm run setup
 npm run dev
 ```

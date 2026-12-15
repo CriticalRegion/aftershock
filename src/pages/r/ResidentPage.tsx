@@ -105,6 +105,10 @@ export function ResidentPage({ residentId }: { residentId: string }) {
         </div>
       </header>
       <div className="max-w-md mx-auto px-4 pt-3 pb-28">
+        {!supabase && resident && <div role="note" className="mb-3 rounded-[12px] border border-trapped bg-trapped-tint p-3 text-row">
+          <p className="font-semibold">{t.demo}</p>
+          <a href="tel:999" className="inline-block mt-1 font-semibold underline underline-offset-4">{t.emergency}</a>
+        </div>}
         {resident
           ? <CheckIn key={resident.id} resident={resident} lang={lang} t={t} />
           : <div role="alert" className="text-body">
@@ -233,7 +237,7 @@ function CheckIn({ resident, lang, t }: { resident: Resident; lang: Lang; t: Cop
         <div aria-live="polite">
           {status.phase === 'sending' && <p className="text-body mt-2">{t.sending}</p>}
           {status.phase === 'saved' && <p className="text-body mt-2 border-t border-rule pt-3">
-            <span className="font-semibold">{t.saved}</span><br />
+            <span className={`font-semibold ${supabase ? '' : 'text-trapped'}`}>{supabase ? t.saved : t.demo}</span><br />
             <span aria-hidden className={`${choice.text} me-2`}>{STATE[status.state].shape}</span>{t[choice.label]}
             {status.state === 'trapped' && <><br />{t.howMany} <bdi className="font-semibold">{status.count}</bdi></>}
           </p>}
@@ -258,7 +262,7 @@ function CheckIn({ resident, lang, t }: { resident: Resident; lang: Lang; t: Cop
         <div aria-live="polite">
           {needs?.phase === 'sending' && <p className="text-body mt-3">{t.sending}</p>}
           {needs?.phase === 'saved' && <div className="text-body mt-3">
-            <p className="font-semibold">{t.saved}</p>
+            <p className={`font-semibold ${supabase ? '' : 'text-trapped'}`}>{supabase ? t.saved : t.demo}</p>
             <ul>{needs.keys.map(k => <li key={k}>{t[k]}</li>)}</ul>
           </div>}
           {needs?.phase === 'failed' && <Failed t={t} disabled={busy} retry={() => sendNeeds(needs.keys)} />}
@@ -281,6 +285,7 @@ function TalkToWarden({ resident, lang, t }: { resident: Resident; lang: Lang; t
   const live = call.status === 'connected'
   const start = async () => {
     setErr(null)
+    if (!call.configured) { setErr('Voice calls are not set up in this demo.'); return }
     try { await startWithMic(() => call.start({ ...resident, language: lang })) }
     catch (e) { setErr(e instanceof Error && e.message === 'insecure' ? 'The microphone needs a secure (https) link.' : e instanceof DOMException ? t.micBlocked : e instanceof Error ? e.message : String(e)) }
   }
